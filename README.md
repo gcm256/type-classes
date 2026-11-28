@@ -18,6 +18,73 @@ fmap = \f xs -> xs >>= (\x -> return (f x))           -- Defn of >>=
      = flip (>>=) . (.) return                        -- Remove redundant parens
 </pre>
 
+----
+
+## Unification
+
+- L-functions, Riemann Hypothesis (RH), (FunctionField/𝔽<sub>q</sub>)-Curve-RH, Generalized-RH, Extended-RH, Grand-RH
+  
+- Langlands Program (Analytic <-> Algebraic <-> Geometric)
+  - Functoriality
+  - Reciprocity
+
+- 𝔽₁-Geometry
+- Scheme, Variety, Ideal, Bundle, Fiber
+- Spinor, Tensor
+- {Spinor Bundle, Tensor Bundle} ⊂ Vector Bundle ⊂ Fiber Bundle
+- In Mathematical Physics (Differential Geometry not Abstract Algebra), a Field is a Section of a Bundle over a Manifold.
+  - In Functorial Mathematical Physics, most Field Theories, including the topological & geometric FTs
+   (eg Classical FT, QFT etc) can be modeled as a Functor.
+- Symmetry, Group
+
+- Category, Set, Type, Prop, Pred, Logic & Proof Theory, Computation-Model
+- Computable (partial-recursive) Functions (**RE**), Decidable (total-recursive) Functions (**R**)
+  - LL(1), LR(0), SLR, LALR(1), LR(1), LR(k), DCFL/DCFG, GLR, CFL/CFG
+
+----
+
+> [!TIP]
+> **L-functions always have symmetry**. Mostly about a vertical line, but the symmetry can be some other kind eg rotational
+> symmetry about a point etc.
+> 
+> ----
+> 
+> **QFT is a Functor**.
+> Functorial Field Theory aims to formulate _every_ Field Theory as a Functor. The functorial definition of a Field Theory
+> always maps spacetime geometry/topology to algebraic or state data. In any Field Theory, there's a deep geometric and 
+> algebraic architecture governed by category theory.
+>
+> 
+> Fields in Math (Abstract Algebra) & Fields in Physics (Field Theory & Differential Geometry) are _completely_
+> different concepts. They only share the English word "Field".
+> * Math (A Field is an abstract algebraic structure: A set equipped with two operations satisfying some well-defined
+> properties)
+>    * Number Field 
+>    * Galois Field
+>    * Scalar Field 
+>    * Vector Field & Vector Space
+>  * Physics (A Field is quantity assigned to every point of space or spacetime)
+>    * Classical FT
+>      * Electric Field
+>      * Magnetic Field 
+>      * EM Field 
+>      * Gravitational Field 
+>      * Force Field
+>      * Potential Field 
+>      * Pressure Field
+>      * Temperature Field
+>      * Velocity Field
+>    * Relativistic FT
+>      * (Spacetime) Tensor Field 
+>    * Quantum FT (QFT) ≡ QM + Sp Rel ≡ (Special) Relativistic QM
+>      * Internal Tensor Field 
+>      * Spinor Field
+>    * Unified FT (UFT) ≡ QM + Gen Rel ≡ Quantum Gravity
+
+----
+
+----
+
 ## Relationship between Field, Ring, Abelian Group, Group, Monoid, Semi-group, Set:
 
 Field $(+, \times)$ ⟹ Ring $(+, \times)$ ⟹ Abelian Group $(+)$ ⟹ Group $(+)$ ⟹ Monoid $(+)$ ⟹ Semigroup $(+)$ ⟹ Set
