@@ -29,17 +29,22 @@ fmap = \f xs -> xs >>= (\x -> return (f x))           -- Defn of >>=
   - Reciprocity
 
 - 𝔽₁-Geometry
-- Scheme, Variety, Ideal, Bundle, Fiber
+- Scheme, Variety, Ideal, [Sheaves](https://en.wikipedia.org/wiki/Sheaf_(mathematics)#Sheaves), [Bundle](https://en.wikipedia.org/wiki/Bundle_(mathematics)),
+  [Fiber](https://en.wikipedia.org/wiki/Fiber_(mathematics))
 - Spinor, Tensor
-- {Spinor Bundle, Tensor Bundle} ⊂ Vector Bundle ⊂ Fiber Bundle
-- In Mathematical Physics (Differential Geometry not Abstract Algebra), a Field is a Section of a Bundle over a Manifold.
-  - In Functorial Mathematical Physics, most Field Theories, including the topological & geometric FTs
-   (eg Classical FT, QFT etc) can be modeled as a Functor.
-- Symmetry, Group
+- {[Spinor Bundles](https://en.wikipedia.org/wiki/Spinor_bundle), [Tensor Bundles](https://en.wikipedia.org/wiki/Tensor_bundle)} ⊂
+  [Vector Bundles](https://en.wikipedia.org/wiki/Vector_bundle) ⊂ [Fiber Bundles](https://en.wikipedia.org/wiki/Fiber_bundle)
+- Field Theory & Differential Geometry: Geometric Field aka Physical Field aka [Section](https://en.wikipedia.org/wiki/Section_(category_theory))
 
-- Category, Set, Type, Prop, Pred, Logic & Proof Theory, Computation-Model
+- Ring Theory & Algebraic Geometry: Algebraic Field, Algebraic Curve (eg Elliptic Curve, Hyperelliptic Curve, Superelliptic Curve)
+- Group Theory & Abstract Algebra: Symmetry, Group
+
+- Homotopy Equivalence, Homothety, Homology, Cohomology, Homeomorphism
+- Type Theory & Programming Language Theory: Category, Set, Type, Prop, Pred, Logic & Proof Theory, Computation-Model
 - Computable (partial-recursive) Functions (**RE**), Decidable (total-recursive) Functions (**R**)
   - LL(1), LR(0), SLR, LALR(1), LR(1), LR(k), DCFL/DCFG, GLR, CFL/CFG
+
+- [Order Theory](https://en.wikipedia.org/wiki/Template:Order_theory) & [Coding Theory](https://en.wikipedia.org/wiki/Template:Discrete_mathematics_topics)
 
 ----
 
@@ -48,23 +53,57 @@ fmap = \f xs -> xs >>= (\x -> return (f x))           -- Defn of >>=
 > symmetry about a point etc.
 > 
 > ----
+>
+> In Functorial Mathematical Physics, most Field Theories, including the topological & geometric FTs (eg Classical FT, QFT etc) can be modeled as a Functor.
 > 
-> **QFT is a Functor**.
+> 🔆 **QFT is a Functor**. 🔆 A QFT is a symmetric monoidal functor mapping a category of geometric spacetimes/cobordisms to the category of complex vector spaces.
+> 
 > Functorial Field Theory aims to formulate _every_ Field Theory as a Functor. The functorial definition of a Field Theory
 > always maps spacetime geometry/topology to algebraic or state data. In any Field Theory, there's a deep geometric and 
 > algebraic architecture governed by category theory.
 >
+> Categorical / functorial view of field theories: In modern mathematical physics, many well-behaved or formalized field theories—classical, quantum, topological, or
+> statistical—are modeled via functors or close categorical cousins (sheaves, cosheaves, factorization algebras, or higher/extended functors).
+> Lagrangians, equations of motion, and path integrals act as concrete descriptions or computational tools built on this underlying geometric and
+> algebraic structure, associating algebraic or state/phase-space data to spacetime regions or cobordisms (covariantly or contravariantly depending on the setup).
+>
+> ----
 > 
-> Fields in Math (Abstract Algebra) & Fields in Physics (Field Theory & Differential Geometry) are _completely_
-> different concepts. They only share the English word "Field".
-> * Math (A Field is an abstract algebraic structure: A set equipped with two operations satisfying some well-defined
-> properties)
+> ✨✨ [Fields](https://en.wikipedia.org/wiki/Field_(mathematics)) in [Ring Theory](https://en.wikipedia.org/wiki/Ring_theory) & Abstract Algebra (**algebraic fields**) \
+> and \
+> ✨✨ [Fields](https://en.wikipedia.org/wiki/Field_(physics)) in Mathematical Physics, [Field Theory](https://en.wikipedia.org/wiki/Field_(physics)#Field_theory) & Differential Geometry
+> (**geometric fields** aka **sections**) \
+> are _completely_ different concepts. They only share the English word "Field". 
+> 
+> **Algebraic Field** and **Geometric Field (Section)** are **disjoint classifications** once the object is specified (a field-axiom structure vs. a bundle section).
+>
+> ----
+> 
+> **Algebraic Field** = a _structure_ $(K, +, \cdot)$ obeying the field axioms. For example:
+> - A [Function Field](https://en.wikipedia.org/wiki/Algebraic_function_field) (like $ℂ(z)$ or $k(X)$ ) is an **algebraic field**
+>   _whose elements are functions arising from a geometric space_—so it is an algebraic field with a geometric origin and interpretation, rather than a section of a bundle.
+>
+> ----
+> 
+> **Geometric Field (Section)** = a _map_ $s : \\; M \to E$ over a manifold/space. It is a [Section](https://en.wikipedia.org/wiki/Section_(fiber_bundle)) of a Bundle over a Manifold.
+> For example:
+> - A [Vector Field](https://en.wikipedia.org/wiki/Vector_field) is a Section of a [Tangent Vector Bundle](https://en.wikipedia.org/wiki/Tangent_vector_bundle).
+> - A [Tensor Field](https://en.wikipedia.org/wiki/Tensor_field) is a Section of a Tensor Bundle. ‼️ Note: A **tensor bundle** is already built out of the **tangent bundle** $TM$
+>   and **cotangent bundle** $T^{*}M$ (which are the bundles of _tangent_ and _cotangent_ vectors), so people call it a **tensor bundle** rather than a "tangent tensor bundle."
+>   - The bundle $T^{(p,q)}M \to M$ is called a **tensor bundle** (not a "tangent tensor bundle", partly because it mixes both _tangent_ factors $T_x M$ and 
+>     _cotangent_ / dual factors $T_x^* M$, and partly because "tensor" already specifies the type of object in the fiber).
+>
+> ----
+> 
+> * **Algebraic Fields** (An abstract algebraic structure: A set equipped with two operations satisfying some well-defined properties)
 >    * Number Field 
 >    * Galois Field
->    * Scalar Field 
->    * Vector Field & Vector Space
->  * Physics (A Field is quantity assigned to every point of space or spacetime)
+>    * Function Field 
+>  * **Geometric Fields** aka **Sections** aka **Physical Fields** (A quantity assigned to every point of space or spacetime. Formally, a Section of a Bundle over a manifold/space)
 >    * Classical FT
+>      * Scalar Field 
+>      * Vector Field
+>      * Tensor Field
 >      * Electric Field
 >      * Magnetic Field 
 >      * EM Field 
@@ -149,7 +188,7 @@ the _exact_ same class of decision problems (the **RE complexity class**).
 > - **Unfold:** $D \vdash D \implies D$ (treating a proof as a function)
 > - **Fold:** $D \implies D \vdash D$ (packaging a function back into a proof)
 > 
-> In ULC, there's only one Type, ie only one Type, the Universal Type $D$, corresponding to the Universal Proposition $D$.
+> In ULC, there's only one Type, the Universal Type $D$, corresponding to the Universal Proposition $D$.
 >
 > Every ULC λ-term corresponds 1-to-1 to a distinct proof tree of $D$:
 >
@@ -189,7 +228,7 @@ the _exact_ same class of decision problems (the **RE complexity class**).
 > 
 > **Structural Isomorphism vs Intensional Equivalence vs. Extensional Equivalence**
 > - **Structural Isomorphism (Cross-system translation)**: (Strongest — System-to-System Bijection). Refers to **1-to-1 structure-preserving map** between
->   the rules, terms, and step-by-step evaluation rules of System A and System B. Untyped λ-Calculus (ULC) and Inconsistent Recursive Logic (IRL) are **tructurally isomorphic**
+>   the rules, terms, and step-by-step evaluation rules of System A and System B. Untyped λ-Calculus (ULC) and Inconsistent Recursive Logic (IRL) are **structurally isomorphic**
 >   ($\cong$) because there's a bijective mapping between these two entire formal systems that preserves their grammar, construction rules, and step-by-step reduction mechanics.
 >
 > - **Intension (White-box implementation: The *How* — Mechanism & Syntax)**: (Intermediate — White-Box Equality). Refers to internal structure, code, or operational rules.
@@ -207,7 +246,7 @@ the _exact_ same class of decision problems (the **RE complexity class**).
 Even if Logics, Models of Computation, and Type-Systems all correspond to each other, **not every logic system corresponds to a useful or Turing-complete model of computation**, 
 though every _constructive_ logic corresponds to _some_ restricted computational system (often sub-Turing).
 
-To see why, we have to separate **Turing completeness** (computing all Recursively Enumerable / RE sets) from **logical** consistency (not being able to prove `False`).
+To see why, we have to separate **Turing completeness** (computing all Recursively Enumerable / RE sets) from **logical consistency** (not being able to prove `False`).
 
 #### The Fundamental Trade-Off: Consistency vs. Turing Completeness
 
@@ -754,7 +793,7 @@ See also: [Curry-Howard Mapping](#curryhoward-mapping)
 >   You must manually add them as extensions, to make **λP-extended**.
 > - But λP2 is impredicative. So having just ∀ and ➝ gives you (via _simulation_) the exact same logical power as having all the connectives, inductive data types and arithmetic.
 > - Logic Order (Quantification-level):
->   - First-order: λP, λP-extended, Universe-free MLT
+>   - First-order: λP, λP-extended, Universe-free MLTT
 >   - Predicative Second-order: Single-universe MLTT, Single-Universe pCIC (CIC with only `Type0` universe. After removing `Prop` and all universes above `Type0`)
 >   - Full (Impredicative) Second-order: λP2 _(The minimal λP2 with only ∀ and ➝ is sufficient to get all features of λP2, via simulation)_
 >
