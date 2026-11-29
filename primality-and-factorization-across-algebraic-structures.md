@@ -44,8 +44,25 @@
 - **Hasse Eisenstein-Kummer Reciprocity**: States solvability conditions of $x^n \equiv p \pmod{q}$ when $p$ and $q$ are restricted to cyclotomic fields and $n=𝓵$ is a prime power.
 - **Artin's Reciprocity Theorem**: Extends reciprocity laws to _all_ **abelian** extensions of _any_ number field (which covers all power residue laws for any $n$)
   eg General Galois groups of extension fields.
-- **[Langlands Reciprocity](https://en.wikipedia.org/wiki/Langlands_program#Reciprocity)**: Generalization of Artin reciprocity to **non-Abelian** Galois extensions of number fields.
+- **[Langlands Reciprocity (LR) conjecture](https://en.wikipedia.org/wiki/Langlands_program#Reciprocity)**: Generalization of Artin reciprocity to **non-Abelian** Galois extensions
+  of number fields.
   - Expresses the idea that any **motivic object** has a corresponding **automorphic object** with the same L-function. See [The LMFDB universe](https://www.lmfdb.org/universe).
+  - Gives a correspondence between [automorphic representations](https://en.wikipedia.org/wiki/Automorphic_form#Automorphic_representations) **$π$**, of
+    a [reductive group](https://en.wikipedia.org/wiki/Reductive_group) **$G$** and homomorphisms **$φ$** from a [Langlands group](https://en.wikipedia.org/wiki/Langlands_group) **$𝓛_F$**
+    to an [L-group](https://en.wikipedia.org/wiki/Langlands_dual_group) **$ᴸG$**.
+
+$$
+\Huge \qquad π(G) \qquad \longleftrightarrow \qquad φ \\; : \\; 𝓛_F \to ᴸG
+$$
+ 
+Langlands Reciprocity (LR) is the special case of the [Langlands Functoriality (LF) conjecture](https://en.wikipedia.org/wiki/Langlands_program#Functoriality), 
+when one of the reductive groups is trivial.
+
+**Langlands Functoriality (LF) conjecture** states that a suitable homomorphism $u$ of L-groups is expected to give a correspondence between [automorphic forms](https://en.wikipedia.org/wiki/Automorphic_form) (in the global case) or representations (in the local case):
+
+$$
+\Huge u \\; : \\; ᴸG_1 \to ᴸG_2 \quad \implies \quad π_1(G_1) \leadsto π_2(G_2)
+$$
 
 ----
 
