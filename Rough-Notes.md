@@ -686,8 +686,9 @@ Symmetry Groups occur in the following areas of study:
 ----
 
 - https://en.wikipedia.org/wiki/Linear_group (aka https://en.wikipedia.org/wiki/Matrix_group) & https://en.wikipedia.org/wiki/Projective_linear_group
-- https://en.wikipedia.org/wiki/General_linear_group $\cong$ (≡ up to isomorphism) The group of all Isomorphisms (Bijective Linear Maps/Transformations).
-  - https://en.wikipedia.org/wiki/Special_linear_group
+- https://en.wikipedia.org/wiki/General_linear_group $\cong$ (≡ up to isomorphism) The group of all Isomorphisms (Bijective Linear Maps/Transformations). $\text{GL}(n)$ consists
+  of all $n \times n$ **invertible** matrices (ie determinant ≠ 0).
+  - https://en.wikipedia.org/wiki/Special_linear_group $\text{SL}(n)$ consists of all $n \times n$ matrices with determinant = 1.
   - https://en.wikipedia.org/wiki/SL2(R) / https://en.wikipedia.org/wiki/PSL(2,R)
   - https://en.wikipedia.org/wiki/Projective_general_linear_group
 
@@ -707,6 +708,12 @@ Symmetry Groups occur in the following areas of study:
       - https://en.wikipedia.org/wiki/Fuchsian_group
         - https://en.wikipedia.org/wiki/PSL(2,Z) aka https://en.wikipedia.org/wiki/Modular_group
           - https://en.wikipedia.org/wiki/PSL(2,7)
+
+----
+
+$$
+\LARGE \text{SO}(n) \subset \text{SU}(n) \subset \text{SL}(n,ℂ) \subset \text{GL}(n,ℂ)
+$$
 
 ----
 
