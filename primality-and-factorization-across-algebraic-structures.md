@@ -43,30 +43,30 @@
   - and so on.
 - **Hasse Eisenstein-Kummer Reciprocity**: States solvability conditions of $x^n \equiv p \pmod{q}$ when $p$ and $q$ are restricted to cyclotomic fields and $n=𝓵$ is a prime power.
 - **Artin's Reciprocity Theorem**: Extends reciprocity laws to _all_ **abelian** extensions of _any_ number field (which covers all power residue laws for any $n$)
-  eg General Galois groups of extension fields.
+  eg Galois groups of abelian extensions.
 - **[Langlands Reciprocity (LR) conjecture](https://en.wikipedia.org/wiki/Langlands_program#Reciprocity)**: Generalization of Artin reciprocity to **non-Abelian** Galois extensions
   of number fields.
   - Expresses the idea that any **motivic object** has a corresponding **automorphic object** with the same L-function. See [The LMFDB universe](https://www.lmfdb.org/universe).
   - Put more formally, over a global field $F$, it aims to establish a correspondence (_matched_ via **L-Functions**, _using_ **Representation Theory**, **Harmonic Analysis**
     & **Abstract Algebra**) between:
-    - **Analytic Number Theory & Lie Symmetry Groups**: _algebraic/cohomological_
-      [**automorphic representations**](https://en.wikipedia.org/wiki/Automorphic_form#Automorphic_representations) **$π$**, of
-      a [reductive group](https://en.wikipedia.org/wiki/Reductive_group) **$G$** over $F$, and
-    - **Algebraic Number Theory & Arithmetic Geometry**: _motivic/geometric_ [**Galois representations**](https://en.wikipedia.org/wiki/Galois_representations) of **$G$**,
-      encoded via **Langlands parameters**—homomorphisms **$φ$** from the (conjectural) [Langlands group](https://en.wikipedia.org/wiki/Langlands_group) **$𝓛_F$** to
-      the [L-group](https://en.wikipedia.org/wiki/Langlands_dual_group) **$ᴸG$**.
+    - **Analytic Number Theory & Reductive Group Symmetries**: _All_ [**automorphic representations**](https://en.wikipedia.org/wiki/Automorphic_form#Automorphic_representations)
+      **$π$** of **$G(𝔸_F)$** (for a [reductive group](https://en.wikipedia.org/wiki/Reductive_group) **$G$** over $F$), and
+    - **Algebraic Number Theory & Arithmetic Geometry**: _Generalized ᴸG-valued_ **Galois representations**, encoded as **Langlands parameters**—homomorphisms **$φ$** from the
+      (conjectural) [Langlands group](https://en.wikipedia.org/wiki/Langlands_group) **$𝓛_F$** to the [L-group](https://en.wikipedia.org/wiki/Langlands_dual_group) **$ᴸG$**.
+  - The **algebraic/cohomological** automorphic representations correspond to the **motivic/geometric [Galois representations](https://en.wikipedia.org/wiki/Galois_representations)**.
 
 $$
-\Huge \qquad π(G) \qquad \longleftrightarrow \qquad φ \\; : \\; 𝓛_F \to ᴸG
+\Huge \qquad π \qquad \longleftrightarrow \qquad φ \\; : \\; 𝓛_F \to ᴸG
 $$
  
-Langlands Reciprocity (LR) is the special case of the [Langlands Functoriality (LF) conjecture](https://en.wikipedia.org/wiki/Langlands_program#Functoriality), 
-when one of the reductive groups is trivial.
+Langlands Reciprocity (LR) is the special case of the [Langlands Functoriality (LF) conjecture](https://en.wikipedia.org/wiki/Langlands_program#Functoriality) when $G_1$ is 
+the trivial group ie $G_1 = \\{1\\}$.
 
-**Langlands Functoriality (LF) conjecture** states that a suitable homomorphism $u$ of L-groups is expected to give a correspondence between [automorphic forms](https://en.wikipedia.org/wiki/Automorphic_form) (in the global case) or representations (in the local case):
+**Langlands Functoriality (LF) conjecture** states that a suitable homomorphism $u$ of L-groups (an _L-homomorphism_) is expected to induce a transfer between 
+[automorphic representations](https://en.wikipedia.org/wiki/Automorphic_form) (in the global case) or admissible representations (in the local case):
 
 $$
-\Huge u \\; : \\; ᴸG_1 \to ᴸG_2 \quad \implies \quad π_1(G_1) \leadsto π_2(G_2)
+\Huge u \\; : \\; ᴸG_1 \to ᴸG_2 \quad \implies \quad π_1 \leadsto π_2
 $$
 
 ----
