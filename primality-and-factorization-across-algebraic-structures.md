@@ -49,16 +49,49 @@
   - Expresses the idea that any **motivic object** has a corresponding **automorphic object** with the same L-function. See [The LMFDB universe](https://www.lmfdb.org/universe).
   - Put more formally, over a global field $F$, it aims to establish a correspondence (_matched_ via **L-Functions**, _using_ **Representation Theory**, **Harmonic Analysis**
     & **Abstract Algebra**) between:
-    - **Analytic Number Theory & Reductive Group Symmetries**: _All_ [**automorphic representations**](https://en.wikipedia.org/wiki/Automorphic_form#Automorphic_representations)
+    - **Analytic Number Theory, Harmonic Analysis & Reductive Group Symmetries**: _All_
+     [**automorphic representations**](https://en.wikipedia.org/wiki/Automorphic_form#Automorphic_representations)
       **$π$** of **$G(𝔸_F)$** (for a [reductive group](https://en.wikipedia.org/wiki/Reductive_group) **$G$** over $F$), and
-    - **Algebraic Number Theory & Arithmetic Geometry**: _Generalized ᴸG-valued_ **Galois representations**, encoded as **Langlands parameters**—homomorphisms **$φ$** from the
-      (conjectural) [Langlands group](https://en.wikipedia.org/wiki/Langlands_group) **$𝓛_F$** to the [L-group](https://en.wikipedia.org/wiki/Langlands_dual_group) **$ᴸG$**.
+    - **Algebraic Number Theory, Arithmetic Geometry & Galois Symmetries**: _Generalized ᴸG-valued_ **Galois representations**, encoded as **Langlands parameters**—homomorphisms **$φ$**
+      from the (conjectural) [Langlands group](https://en.wikipedia.org/wiki/Langlands_group) **$𝓛_F$** to the [L-group](https://en.wikipedia.org/wiki/Langlands_dual_group) **$ᴸG$**.
   - The **algebraic/cohomological** automorphic representations correspond to the **motivic/geometric [Galois representations](https://en.wikipedia.org/wiki/Galois_representations)**.
+  - Both (_analytic_ and _geometric_) sides of the correspondence share the same base number field $F$ and are linked by L-Functions serving as the shared bridge.
+
+----
 
 $$
 \Huge \qquad π \qquad \longleftrightarrow \qquad φ \\; : \\; 𝓛_F \to ᴸG
 $$
- 
+
+----
+
+> [!NOTE]
+> - **$π$ is an (infinite-dimensional) automorphic representation of $G(𝔸_F)$**: It is a homomorphism $π \\; : \\; G(𝔸_F) \to \text{GL}(V)$ acting on a space of functions $V$.
+> - **$φ$ is a (generalized Galois) representation of $𝓛_F$ into $ᴸG$**: A Langlands Parameter. It is a homomorphism $φ \\; : \\; 𝓛_F \to ᴸG$ mapping the Langlands Group to the L-group.
+> - **$r$ is a (finite-dimensional) representation of $ᴸG$**: It is a homomorphism $r \\; : \\; ᴸG \to \text{GL}_N(ℂ)$ mapping the L-group into $N \times N$ complex matrices.
+>
+> Because $𝓛_F \xlongrightarrow{\varphi}{}^{L}G\xlongrightarrow{r}\text{GL}_{N}(ℂ)$, (ie $\varphi$⁠ lands in ${}^{L}G\$ and $r$ starts at ${}^{L}G$⁠), composing them ($r \circ \varphi$)
+> gives a plain $N$⁠-dimensional complex representation of $𝓛_F$⁠—whose Artin-style L-function $L(s, r \circ \varphi)$ matches the automorphic Langlands L-function $L(s, \pi, r)$! 
+> 
+> Thus, for a given $G$, correspondence between a single $π$ and single $φ$ is same as: $\forall \\, r : ᴸG \to \text{GL}_N(ℂ), \quad L(s, π, r) = L(s, r \circ \varphi)$
+> - where $r$ ranges over finite-dimensional (continuous/admissible) representations of ${}^L G$
+> 
+> A single $π$ and single $φ$ do not generate just one matching L-function. Instead, they generate an **entire infinite family** of matching L-functions—one for every possible $r$.
+>
+> 1. Before fixing $r$ (on $`G`$): For a single $π$ on a general group $G$⁠, varying $`r: {}^L G \to \text{GL}_{N}(ℂ)`$ gives you infinitely many different Langlands L-functions $L(s,π,r)$.
+> 2. Once you fix a specific $r$ (moving to $`\text{GL}_{N}`$): That specific $r$ (with $`N = \dim(r)`$) transfers $π$ to a representation $`\Pi _{r}`$⁠ on $`\text{GL}_{N}`$⁠,
+>    where that L-function becomes the **single standard** (Godement–Jacquet) L-function $L(s, \Pi_r)$ of $`\text{GL}_{N}`$⁠.
+> 
+> (And since every $N$-dimensional Artin, Hecke, or Motivic L-function already starts with a fixed dimension $N$⁠, it maps directly to the standard L-function $L(s, \Pi)$
+> of $\text{GL}_{N}$⁠! 🔆 For an L-Function, $N$ = dimension = degree 🔆)
+>
+> Quick Rule of Thumb: Keep $L(s, \Pi_r)$ in your notes whenever $r$⁠ is still in play so you don't lose track of where $\Pi _{r}$⁠ came from!
+> - $`\Pi _{r}`$ = An automorphic representation on $`\text{GL}_{N}`$⁠ obtained by transferring $π$ from another group $G$⁠ via $r$. (With that $r$, compute $`N = \dim(r)`$)⁠.
+> - $`\Pi`$⁠ = An automorphic representation living directly on $`\text{GL}_{N}`$⁠ from the start. ($N$ is _already_ given and known).
+
+
+----
+
 Langlands Reciprocity (LR) is the special case of the [Langlands Functoriality (LF) conjecture](https://en.wikipedia.org/wiki/Langlands_program#Functoriality) when $G_1$ is 
 the trivial group ie $G_1 = \\{1\\}$.
 
@@ -106,13 +139,29 @@ Langlands Main Branch attempts to Meta-Generalize the General-Algebraic, General
 > [!NOTE]
 > [Langlands Program](https://mathworld.wolfram.com/LanglandsProgram.html) includes a set of conjectures (many are proven, some are active research areas) about deep connections between:
 >
-> - Abstract Algebra (Galois Theory, Field Theory, Group Theory, Number Theory) eg [Artin L-Function L(s,ρ)](https://mathworld.wolfram.com/ArtinL-Function.html)
+> - Algebraic Number Theory & Galois Theory (using Abstract Algebra: Algebraic Fields & Group Theory) — eg [Artin L-Function L(s,ρ)](https://mathworld.wolfram.com/ArtinL-Function.html)
 >   (https://en.wikipedia.org/wiki/Artin_L-function),
-> - Analysis (Automorphic Forms) eg [Hecke L-Function Lᴋ(s,𝜓)](https://mathworld.wolfram.com/HeckeL-Function.html), and
-> - [Geometry](https://en.wikipedia.org/wiki/Langlands_program#Geometric_conjectures) eg [Motivic L-Function L(M,s)](https://en.wikipedia.org/wiki/Motivic_L-function), 
->  [The Hasse-Weil L-Function L(E,s) of an Elliptic Curve](https://mathworld.wolfram.com/Hasse-WeilL-Function.html) 
->  - (See [Geometric Langlands Program](https://handwiki.org/wiki/Geometric_Langlands_program) aka
->    [Geometric Langlands Correspondence](https://mathworld.wolfram.com/GeometricLanglandsCorrespondence.html))
+> - Representation Theory, Harmonic Analysis & Automorphic Forms — eg  [Hecke L-Function Lᴋ(s,𝜓)](https://mathworld.wolfram.com/HeckeL-Function.html) or L-functions of modular forms, and
+> - [Arithmetic & Algebraic Geometry](https://en.wikipedia.org/wiki/Langlands_program#Geometric_conjectures) — eg
+>   [Motivic L-Functions L(M,s)](https://en.wikipedia.org/wiki/Motivic_L-function), such as the
+>   [The Hasse-Weil L-Function L(E,s) of an Elliptic Curve](https://mathworld.wolfram.com/Hasse-WeilL-Function.html) 
+>
+> Conjecturally, **Automorphic L-functions L(s,π)** generalize all of the above—every Artin, Hecke, and Motivic L-function matches an Automorphic L-function.
+> This is Classical Langlands Program. It relates **Number Theory** and **Representation Theory**.
+>
+> ----
+> 
+> See also: [Geometric Langlands Program](https://handwiki.org/wiki/Geometric_Langlands_correspondence) aka
+> [Geometric Langlands Correspondence](https://mathworld.wolfram.com/GeometricLanglandsCorrespondence.html), a categorical analogue over function fields/curves.
+> 
+> - There are no L-Functions so the correspondence upgrades from matching _functions_ to matching **_categories_**.
+>   - To build an L-function L(s, π), you need to multiply local factors over every prime number $p$⁠ (or every point on a curve over a _finite_ field).
+>     When you move to a curve over the **complex numbers ℂ⁠** (a Riemann surface), there are infinitely many points and no "prime counting" arithmetic—so classical L-functions
+>     L(s, π) cannot even be defined!
+>   - Instead of matching two objects with the same L-function, Geometric Langlands proves an **equivalence between two entire categories**.
+> - At this higher abstraction of categories, **Algebraic Geometry** takes the place of Number Theory.
+>   So Geometric Langlands Program relates **Algebraic Geometry** and **Representation Theory**.
+
 
 ----
 
