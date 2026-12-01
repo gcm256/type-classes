@@ -47,9 +47,11 @@
 - **[Langlands Reciprocity (LR) conjecture](https://en.wikipedia.org/wiki/Langlands_program#Reciprocity)**: Generalization of Artin reciprocity to **non-Abelian** Galois extensions
   of number fields.
   - Expresses the idea that any **motivic object** has a corresponding **automorphic object** with the same L-function. See [The LMFDB universe](https://www.lmfdb.org/universe).
-  - Gives a correspondence between [automorphic representations](https://en.wikipedia.org/wiki/Automorphic_form#Automorphic_representations) **$π$**, of
-    a [reductive group](https://en.wikipedia.org/wiki/Reductive_group) **$G$** and homomorphisms **$φ$** from a [Langlands group](https://en.wikipedia.org/wiki/Langlands_group) **$𝓛_F$**
-    to an [L-group](https://en.wikipedia.org/wiki/Langlands_dual_group) **$ᴸG$**.
+  - Put more formally, it gives a correspondence between:
+    - **Analysis & Representation Theory (Automorphic Objects)**: [automorphic representations](https://en.wikipedia.org/wiki/Automorphic_form#Automorphic_representations) **$π$**,
+    of a [reductive group](https://en.wikipedia.org/wiki/Reductive_group) **$G$**, and,
+    - **Arithmetic & Geometry (Motivic Objects)**: homomorphisms **$φ$** from the (conjectural) [Langlands group](https://en.wikipedia.org/wiki/Langlands_group) **$𝓛_F$**
+    to $G$'s [L-group](https://en.wikipedia.org/wiki/Langlands_dual_group) **$ᴸG$**.
 
 $$
 \Huge \qquad π(G) \qquad \longleftrightarrow \qquad φ \\; : \\; 𝓛_F \to ᴸG
