@@ -47,11 +47,14 @@
 - **[Langlands Reciprocity (LR) conjecture](https://en.wikipedia.org/wiki/Langlands_program#Reciprocity)**: Generalization of Artin reciprocity to **non-Abelian** Galois extensions
   of number fields.
   - Expresses the idea that any **motivic object** has a corresponding **automorphic object** with the same L-function. See [The LMFDB universe](https://www.lmfdb.org/universe).
-  - Put more formally, it gives a correspondence between:
-    - **Analysis & Representation Theory (Automorphic Objects)**: [automorphic representations](https://en.wikipedia.org/wiki/Automorphic_form#Automorphic_representations) **$π$**,
-    of a [reductive group](https://en.wikipedia.org/wiki/Reductive_group) **$G$**, and,
-    - **Arithmetic & Geometry (Motivic Objects)**: homomorphisms **$φ$** from the (conjectural) [Langlands group](https://en.wikipedia.org/wiki/Langlands_group) **$𝓛_F$**
-    to $G$'s [L-group](https://en.wikipedia.org/wiki/Langlands_dual_group) **$ᴸG$**.
+  - Put more formally, over a global field $F$, it aims to establish a correspondence (_matched_ via **L-Functions**, _using_ **Representation Theory**, **Harmonic Analysis**
+    & **Abstract Algebra**) between:
+    - **Analytic Number Theory & Lie Symmetry Groups**: _algebraic/cohomological_
+      [**automorphic representations**](https://en.wikipedia.org/wiki/Automorphic_form#Automorphic_representations) **$π$**, of
+      a [reductive group](https://en.wikipedia.org/wiki/Reductive_group) **$G$** over $F$, and
+    - **Algebraic Number Theory & Arithmetic Geometry**: _motivic/geometric_ [**Galois representations**](https://en.wikipedia.org/wiki/Galois_representations) of **$G$**,
+      encoded via **Langlands parameters**—homomorphisms **$φ$** from the (conjectural) [Langlands group](https://en.wikipedia.org/wiki/Langlands_group) **$𝓛_F$** to
+      the [L-group](https://en.wikipedia.org/wiki/Langlands_dual_group) **$ᴸG$**.
 
 $$
 \Huge \qquad π(G) \qquad \longleftrightarrow \qquad φ \\; : \\; 𝓛_F \to ᴸG
