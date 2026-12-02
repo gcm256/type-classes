@@ -162,6 +162,52 @@ Langlands Main Branch attempts to Meta-Generalize the General-Algebraic, General
 > - At this higher abstraction of categories, **Algebraic Geometry** takes the place of Number Theory.
 >   So Geometric Langlands Program relates **Algebraic Geometry** and **Representation Theory**.
 
+----
+
+## Riemann Hypothesis (RH) Hierarchy
+
+| Representation Dimension $n$ (aka Degree $n$) | (Algebraic Number Theory world) <br> Number Field ($ℚ$ or arbitrary $`K/ℚ`$) world | (Algebraic Geometry world) <br> Function Field ($𝔽_q(t)$ or $`𝔽_q(C)`$) world |
+|---- |---- |---- |
+| 1 | `Classic-RH`: $\zeta(s)$ over $ℚ$ | (`Trivial`): Zeta function $Z(ℙ^1/𝔽_q, t)$ of $ℙ^1$ over $𝔽_q$ |
+| 1 | `Generalized-RH`: Dirichlet L-functions $L(s, \chi)$ over $ℚ$ | `Dirichlet-FunctionField-RH`: Dirichlet L-functions $L(s, \chi)$ over $𝔽_q(t)$ [§](#geo-form) (Proven by Weil, 1948 — special case of `𝔽q-Curve-RH`) |
+| 1 | `Extended-RH`: Dedekind zeta $\zeta_K(s)$ & Hecke L-functions $L(s, \psi)$, both over $`K/ℚ`$ | `𝔽q-Curve-RH`: Weil Conjectures for Curves (Zeta function $\zeta_C(s)$ of a curve $C$ over $𝔽_q$, and L-functions $L_C(s, \chi)$ of finite-order 1D characters over $𝔽_q(C)$ [§](#geo-form)  — Proven by Weil, 1948) |
+| $n \ge 1$ | `Grand-RH`: Automorphic L-functions $L(s,\pi)$ (Elliptic curves $L(E,s)$, Modular forms $L(s,f)$, Artin L-functions $`L(s,\rho)`$) over $`K/ℚ`$ | `FunctionField-Grand-RH` aka `Weil-Deligne-RH`: Weil Conjectures for all higher-dimensional Varieties & general Function Field L-functions (Zeta function $\zeta_X(s)$ of a $d$-dimensional smooth projective variety $X$ over $𝔽_q$, and $n$-degree L-functions $L(s, \rho)$ or $L(s, \pi)$ over $`𝔽_q(C)`$ — Proven by Deligne, 1974/1980). <br> Includes `FunctionField-Curve-RH`: Specifically refers to elliptic curves $E$ (or genus-$`g`$ curves $`C_2`$) over $`𝔽_q(C)`$ (which geometrically form **2-dimensional surfaces** over $`𝔽_q`$), and their $2$-degree (or $`2g`$-degree) Hasse–Weil L-functions $L(E,s)$ (or $`L(C_2,s)`$) over $`𝔽_q(C)`$. |
+
+
+> [!NOTE]
+> - Calling $L/K$ a finite extension of $K$ means we only need a finite number of basis elements (a finite degree $`[L:K] = d`$) to express everything in $L$ using coefficients from $K$.⁠
+>   - **Finite extension $L$ of a finite field $K=𝔽_q$**: Same or larger size ($`\left|L\right| = q^d \ge q = \left|K\right|`$), and always stays a finite field.
+>   - **Finite extension $L$ of an infinite field $K$**: Same or larger size ($`\left|L\right| \ge \left|K\right|`$), and always stays an infinite field.
+>   - The only way to cross the boundary from finite to infinite is via an **infinite extension** (such as $`𝔽_q(t)`$ or $`\overline{𝔽_q}`$⁠). 
+> - **Number Field** $ℚ$: Infinite elements.
+>   - $`K/ℚ`$: Finite extension of $ℚ$. Has infinite elements.
+> - **Function Field** $𝔽_q(t)$: Infinite elements.
+>   - $`𝔽_q(C)`$: Finite extension of $𝔽_q(t)$. $`𝔽_q(C)`$ is the field of functions on a curve $C$ over $𝔽_q$. Has infinite elements.
+>
+> ----
+>
+> - There are 4 combinations for function fields:
+>   - $𝔽_q$, $𝔽_q$-Curve
+>   - FunctionField, FunctionField-Curve
+> - `𝔽q-Curve-RH` is equivalent to `FunctionField-RH`
+> - `FunctionField` is sometimes more explicitly written as `FunctionField/𝔽q` ie `FunctionField` over `𝔽q`
+> - **There is no `𝔽q-RH` because $𝔽_q$  is a single point (0-dimensional), so its zeta function is completely trivial and has no zeros at all.**
+>   - Geometrically, $𝔽_q$⁠ corresponds to a single point ($`\text{Spec}(𝔽_q)`$).
+>   - Its Hasse-Weil zeta function is simply $`Z(\text{Spec}(𝔽_q), s) = \frac{1}{1 - q^{-s}}`$. Because the numerator is just $1$⁠, there are no non-trivial zeros to formulate
+>     a Riemann Hypothesis about. You must go up to at least 1 geometric dimension (a curve over $𝔽_q$, which is `𝔽q-Curve-RH` ie `FunctionField-RH`) before any
+>     non-trivial zeros appear. 
+>
+> ----
+> 
+> - <a id="geo-form"></a> $\S$ The Algebraic Form Dirichlet L-functions $L(s, \chi)$ over $𝔽_q(t)$ is equivalent to the
+>   Geometric Form: Abelian coverings $`\tilde{C} \to ℙ^1`$ of $ℙ^1$⁠ over $𝔽_q$
+>   - ✨ Note: We get this above item from the next item below, by simply plugging $C = ℙ^1$, whose function field is $𝔽_q(ℙ^1) = 𝔽_q(t)$
+> - The Algebraic Form Hecke L-functions $L_C(s, \chi)$ of finite-order 1D characters over $𝔽_q(C)$ is equivalent to the
+>   Geometric Form: Abelian coverings $`\tilde{C} \to C`$ of the curve $C$ over $𝔽_q$
+>
+> 
+
+https://mathworld.wolfram.com/EllipticCurveConductor.html
 
 ----
 
