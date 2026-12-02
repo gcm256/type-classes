@@ -2,6 +2,45 @@
 
 These are Text and non-YouTube resources.
 
+## 📚📚 Top Books 📚📚
+
+### 📚 Geometry 📚 [^top-books-geometry]
+- Ross Honsberger - 📚 Episodes in Nineteenth and Twentieth Century Euclidean Geometry, Mathematical Assoc. of Amer., 1995
+- John Casey - 📚 [A Treatise on the Analytical Geometry of the Point, Line, Circle, and Conic Sections, Containing an Account of Its Most Recent Extensions, with Numerous Examples,
+  2nd rev. enl. ed. Dublin: Hodges, Figgis, & Co., 1893](https://archive.org/details/treatiseonanalyt00caseuoft/treatiseonanalyt00caseuoft/)
+- John Wellesley Russell - 📚 [An Elementary Treatise on Pure Geometry with Numerous Examples, 1893](https://archive.org/details/cu31924059551501/)
+
+#### 📚 Abstract Algebra & Algebraic Geometry 📚
+- 📖 "Abstract Algebra" by David S. Dummit and Richard M. Foote.
+
+### 📚 Elliptic Curves 📚 [^top-books-elliptic-curves]
+- Robert Bix — 📚 [Conics and Cubics: A Concrete Introduction to Algebraic Curves, 2nd Edition, 2006](https://link.springer.com/book/10.1007/0-387-39273-4)
+- Avner Ash & Robert Gross - 📚 [Elliptic Tales: Curves, Counting, and Number Theory](https://books.google.mk/books?id=42TlrlUv4QcC), Princeton University Press, 2012,
+  [ISBN: 978-0-691-15119-9](https://press.princeton.edu/books/hardcover/9780691151199/elliptic-tales)
+- Silverman & Tate — 📚 [Rational Points on Elliptic Curves (RPEC), 2nd Edition, 2015](https://www.math.brown.edu/johsilve/RPECHome.html)
+- Lawrence C. Washington — 📚 [Elliptic Curves: Number Theory and Cryptography, 2nd Edition, 2008](https://math.umd.edu/~lcw/ellipticcurves.html) 
+- Hankerson & Menezes & Vanstone — 📚 [Guide to Elliptic Curve Cryptography](https://cacr.uwaterloo.ca/ecc/)
+
+### 📚 Physics & QFT 📚 [^top-books-physics-qft]
+- 📚 ["Group Theory in a Nutshell for Physicists"](https://books.google.mk/books?id=DmuYDwAAQBAJ) by Anthony Zee.
+  - https://press.princeton.edu/books/hardcover/9780691162690/group-theory-in-a-nutshell-for-physicists
+- 📚 ["Fearful Symmetry: The Search for Beauty in Modern Physics"](https://books.google.mk/books?id=Xq1mCgAAQBAJ) by Anthony Zee.
+  - https://press.princeton.edu/books/paperback/9780691173269/fearful-symmetry
+- 📚 ["Quantum Field Theory in a Nutshell: Second Edition"](https://books.google.mk/books?id=n8Mmbjtco78C) by Anthony Zee.
+  - https://press.princeton.edu/books/hardcover/9780691140346/quantum-field-theory-in-a-nutshell
+  - https://people.stat.ucla.edu/ywu/Zee.pdf
+- 📚 ["Quantum Field Theory, as Simply as Possible"](https://books.google.mk/books?id=uex8EAAAQBAJ) by Anthony Zee.
+  - https://press.princeton.edu/books/hardcover/9780691174297/quantum-field-theory-as-simply-as-possible
+  - https://sackett.net/ZeeQFTSimply.pdf 
+
+[^top-books-geometry]: 📚📚 See https://github.com/gcm256/geometry/blob/main/README.md#user-content-fn-3-11e4a8b0f8beb3dee4218ecb006a1c95
+[^top-books-elliptic-curves]: 📚📚 See 
+https://github.com/gcm256/crypto1/blob/master/DLP-exists--iff--Cyclic-Subgroup-exists.md#conceptual-grasp-ie-without-the-arithmetic-of-elliptic-curves-book
+[^top-books-physics-qft]: 📚📚 See https://github.com/gcm256/type-classes/blob/master/Rough-Notes.md#books-
+
+----
+----
+
 ## AMS
 
 - [Notices of the American Mathematical Society - Full Issues](https://www.ams.org/cgi-bin/notices/nxgnotices.pl?fm=ful)
@@ -158,7 +197,7 @@ Deep Indigo (2B2D8F)
 - [Numbers as functions](https://arxiv.org/abs/1312.5160), Yuri I. Manin
 - [Analytic L-functions: Definitions, Theorems, and Connections](https://arxiv.org/abs/1711.10375), David W. Farmer, Ameya Pitale, Nathan C. Ryan, Ralf Schmidt
 - [A history of L-functions (reviewed)](https://www.lmfdb.org/knowledge/show/lfunction.history)
-- 📖 "Elliptic Tales: Curves, Counting, and Number Theory" by Avner Ash (Author), Robert Gross (Author)
+- 📖 "Elliptic Tales: Curves, Counting, and Number Theory" by Avner Ash (Author), Robert Gross (Author) https://www.austms.org.au/wp-content/uploads/Gazette/2012/Sep12/BookReviews.pdf
 - https://mathworld.wolfram.com/Rabin-MillerStrongPseudoprimeTest.html
 - https://mathworld.wolfram.com/ModularCurve.html
 - https://mathworld.wolfram.com/topics/L-Series.html
