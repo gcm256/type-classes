@@ -252,17 +252,17 @@ flowchart BT
 ```mermaid
 flowchart LR
     subgraph NF ["NUMBER FIELD WORLD (Char 0 — Open Conjectures)"]
-        NF3["<b>3D+: General Variety X / K (dim d >= 2) & GL_n</b><br/>• <b>Full Grand RH:</b> Zeta zeta_X(s) & n-deg Automorphic/Artin L(s, pi), L(s, rho)<br/><i>▲ (+Higher Dim / Arbitrary GL_n from 2D)</i>"]
-        NF2["<b>2D: Curve E (or C_2) / K (Arithmetic Surface)</b><br/>• <b>Grand RH for Curves:</b> L(E, s), L(C_2, s)<br/><i>▲ (+1D Fiber: Curve over 1D Base)</i>"]
-        NF1["<b>1D: Arithmetic Base: Spec(Z) & Spec(O_K)</b><br/>• <b>Classic RH:</b> zeta(s)<br/>• <b>Generalized RH:</b> Dirichlet L(s, chi)<br/>• <b>Extended RH:</b> Dedekind zeta_K(s), Hecke L(s, psi)"]
-        NF0["<b>0D: No Geometric Base Object</b><br/><i>No base field below Z (Spec(Z) is already 1D)</i>"]
+        NF3["<b>3D+: General Variety X / K (dim d ≥ 2) & GLₙ</b><br/>• <b>Full Grand RH:</b> Zeta ζ_X(s) & n-deg Automorphic/Artin L(s, π), L(s, ρ)<br/><i>↑ Built from 2D by increasing dim d or degree n</i>"]
+        NF2["<b>2D: Curve E (or C₂) / K (Arithmetic Surface)</b><br/>• <b>Grand RH for Curves:</b> L(E, s), L(C₂, s)<br/><i>↑ Built from 1D by adding a 1D curve fiber over K</i>"]
+        NF1["<b>1D: Arithmetic Base: Spec(ℤ) & Spec(𝒪_K)</b><br/>• <b>Classic RH:</b> ζ(s)<br/>• <b>Generalized RH:</b> Dirichlet L(s, χ)<br/>• <b>Extended RH:</b> Dedekind ζ_K(s), Hecke L(s, ψ)"]
+        NF0["<b>0D: No Geometric Base Object</b><br/><i>No base field below ℤ (Spec(ℤ) is already 1D)</i>"]
     end
 
     subgraph FF ["FUNCTION FIELD WORLD (Char p — Proven Theorems)"]
-        FF3["<b>3D+: General Variety X / F_q (dim d >= 2) & GL_n</b><br/>• <b>FunctionField-Grand-RH / Weil-Deligne-RH:</b> Zeta zeta_X(s) & n-deg L(s, pi), L(s, rho) over F_q(C) <i>(Deligne, 1974 / 1980)</i><br/><i>▲ (+Higher Dim / Arbitrary GL_n from 2D)</i>"]
-        FF2["<b>2D: Curve E (or C_2) / F_q(C) = 2D Surface X / F_q</b><br/>• <b>FunctionField-Curve-RH:</b> L(E, s), L(C_2, s) <i>(Deligne, 1974)</i><br/><i>▲ (+1D Fiber: Curve over 1D Base)</i>"]
-        FF1["<b>1D: Base Curve C / F_q = Function Field F_q(C)</b><br/>• P^1/F_q Zeta (Trivial)<br/>• Dirichlet L(s, chi) over F_q(t) / Abelian covers of P^1<br/>• <b>F_q-Curve-RH:</b> zeta_C(s), Hecke L_C(s, chi) <i>(Weil, 1948)</i><br/><i>▲ (+1D Curve over 0D Point)</i>"]
-        FF0["<b>0D: Finite Field F_q</b><br/>Spec(F_q) — Single Point<br/><i>Trivial Zeta (No non-trivial zeros)</i>"]
+        FF3["<b>3D+: General Variety X / 𝔽_q (dim d ≥ 2) & GLₙ</b><br/>• <b>FunctionField-Grand-RH / Weil-Deligne-RH:</b> Zeta ζ_X(s) & n-deg L(s, π), L(s, ρ) over 𝔽_q(C) <i>(Deligne, 1974 / 1980)</i><br/><i>↑ Built from 2D by increasing dim d or degree n</i>"]
+        FF2["<b>2D: Curve E (or C₂) / 𝔽_q(C) ≡ 2D Surface X / 𝔽_q</b><br/>• <b>FunctionField-Curve-RH:</b> L(E, s), L(C₂, s) <i>(Deligne, 1974)</i><br/><i>↑ Built from 1D by adding a 1D curve fiber over 𝔽_q(C)</i>"]
+        FF1["<b>1D: Base Curve C / 𝔽_q ≡ Function Field 𝔽_q(C)</b><br/>• ℙ¹/𝔽_q Zeta (Trivial)<br/>• Dirichlet L(s, χ) over 𝔽_q(t) / Abelian covers of ℙ¹<br/>• <b>𝔽_q-Curve-RH:</b> ζ_C(s), Hecke L_C(s, χ) <i>(Weil, 1948)</i><br/><i>↑ Built from 0D by taking a 1D curve over 𝔽_q</i>"]
+        FF0["<b>0D: Finite Field 𝔽_q</b><br/>Spec(𝔽_q) — Single Point<br/><i>Trivial Zeta (No non-trivial zeros)</i>"]
     end
 
     NF3 <==>|3D+ Twin| FF3
