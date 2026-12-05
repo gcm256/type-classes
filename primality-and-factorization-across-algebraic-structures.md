@@ -314,7 +314,27 @@ flowchart LR
 >
 > 
 
-https://mathworld.wolfram.com/EllipticCurveConductor.html
+----
+
+## BSD Conjecture (Algebraic Rank = Analytic Rank)
+
+- All rational points of any EC is always finitely-generated.
+  - This is equivalent to saying that the algebraic rank r of any EC is always a finite non-negative integer ie (r ∈ℤ && 0 ≤ r < ∞)
+  - When r = 0 (|E(ℚ)| Finite), The total number of rational points (including the point at infinity O) is strictly one of these 12 numbers:
+    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 16. ie, 1 through 16 except {11, 13, 14, 15}
+  - When Rank r ≥ 1 (|E(ℚ)| Infinite): The curve has ∞ rational points (though its finite torsion subgroup inside E(ℚ) still has one of those same 12 sizes).
+
+- https://mathworld.wolfram.com/EllipticCurveConductor.html
+
+- https://www.lmfdb.org/EllipticCurve/Q/14/a/5
+
+- [Elliptic Curve Rank Leaderboard](https://elliptic-rank.icarm.cloud/)
+
+- [New record breaking elliptic curve reported](https://icarm.io/news/new-record-breaking-elliptic-curve-reported/)
+
+<img width="939" height="520" alt="image" src="https://github.com/user-attachments/assets/fbd36457-c30c-4f1d-a7f4-6650000bb2f5" />
+
+See https://youtu.be/zd8xa5hs_yc?t=1243
 
 ----
 
