@@ -93,7 +93,13 @@ https://github.com/gcm256/crypto1/blob/master/DLP-exists--iff--Cyclic-Subgroup-e
 - [![Wolfram MathWorld](https://img.shields.io/badge/Wolfram-MathWorld-DD1100?style=flat&logo=wolfram&logoColor=white)](https://mathworld.wolfram.com/) **[Wolfram MathWorld](https://mathworld.wolfram.com/)**
 - [![Magma Calculator](https://img.shields.io/badge/Magma%20Calculator-8B1A1A?style=flat)](http://magma.maths.usyd.edu.au/calc/) [Magma Calculator](https://magma.maths.usyd.edu.au/calc/)
 - [![SageMathCell](https://img.shields.io/badge/SageMathCell-3333FF?style=flat&logo=sagemath&logoColor=white)](https://sagecell.sagemath.org/) [SageMathCell](https://sagecell.sagemath.org/)
+- [![Vega Editor](https://img.shields.io/badge/Vega%20Editor-2450B2?style=flat&logo=vega&logoColor=white)](https://vega.github.io/editor/)
+  [Vega Data Visualizations Online Editor](https://vega.github.io/editor/)
 
+<!--
+https://github.com/vega/logos
+<link rel="shortcut icon" href="https://vega.github.io/favicon.ico">
+-->
 <!--
 # svg logo
 [![Open in GeoGebra](https://img.shields.io/badge/Open%20in-GeoGebra-6557D2?style=flat&logo=data:image/svg%2Bxml;base64,YOUR_URL_ENCODED_BASE64_HERE)](https://www.geogebra.org/calculator)
