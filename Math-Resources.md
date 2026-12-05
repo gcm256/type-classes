@@ -48,15 +48,42 @@ See https://youtu.be/3fe_ZAzSExY?list=PL300nJOfVNKZH3H-2J_g1bZRYOx-dQUp3&t=2276
 ----
 
 ### ${\color{YellowOrange}\text{OPEN ACCESS}}$ 📙 [Undergraduate Texts in Mathematics](https://link.springer.com/series/0666) (UTM)
-- 📙 [Beginning in Algebraic Geometry](https://link.springer.com/content/pdf/10.1007/978-3-031-88819-9.pdf) by Emily Clader & Dustin Ross 
+- 📙 [Beginning in Algebraic Geometry.pdf](https://link.springer.com/content/pdf/10.1007/978-3-031-88819-9.pdf) by Emily Clader & Dustin Ross 
 
-- 🔍 [brand=Springer content-type=Book openAccess=true language=En discipline="mathematics","physics"](https://link.springer.com/search?query=&content-type=Book&openAccess=true&dateFrom=&dateTo=&language=En&facet-discipline=%22physics%22&facet-discipline=%22mathematics%22&brand=Springer&sortBy=relevance)
+----
 
-- https://www.springernature.com/gp/open-science/journals-books/books
+### Springer ${\color{YellowOrange}\text{OPEN ACCESS}}$ Search
 
-- https://link.springer.com/brands/springer/books
+> [!NOTE]
+> - 🔍 [brand=Springer & content-type=Book & openAccess=true & language=En & discipline="mathematics","physics"](https://link.springer.com/search?query=&content-type=Book&openAccess=true&dateFrom=&dateTo=&language=En&facet-discipline=%22physics%22&facet-discipline=%22mathematics%22&brand=Springer&sortBy=relevance)
+>
+> - https://www.springernature.com/gp/open-science/journals-books/books
+>
+> - https://link.springer.com/brands/springer/books
+>
+> - https://link.springer.com/search?package=openaccess&facet-content-type=%22Book%22
 
-- https://link.springer.com/search?package=openaccess&facet-content-type=%22Book%22
+#### Some Selected ${\color{YellowOrange}\text{OPEN ACCESS}}$ Titles:
+
+- [Beginning in Algebraic Geometry](https://link.springer.com/book/10.1007/978-3-031-88819-9)
+- [The Geometry of Ellipses and Planetary Orbits](https://link.springer.com/book/10.1007/978-3-032-26272-1)
+- [Effective Field Theory for Spontaneously Broken Symmetry](https://link.springer.com/book/10.1007/978-3-031-48378-3)
+- [Differential Geometry: From Elastic Curves to Willmore Surfaces](https://link.springer.com/book/10.1007/978-3-031-39838-4)
+- [Solving Ordinary Differential Equations in Python](https://link.springer.com/book/10.1007/978-3-031-46768-4)
+- [Gravity, Cosmology, and Astrophysics: A Journey of Exploration and Discovery with Female Pioneers](https://link.springer.com/book/10.1007/978-3-031-42096-2)
+- [Linear Algebra Done Right](https://link.springer.com/book/10.1007/978-3-031-41026-0)
+- [Quaternion Algebras](https://link.springer.com/book/10.1007/978-3-030-56694-4)
+- [Quantum Computing for the Quantum Curious](https://link.springer.com/book/10.1007/978-3-030-61601-4)
+- [Particle Physics Reference Library, Volume 1: Theory and Experiments](https://link.springer.com/book/10.1007/978-3-030-38207-0)
+- [Particle Physics Reference Library, Volume 2: Detectors for Particles and Radiation](https://link.springer.com/book/10.1007/978-3-030-35318-6)
+- [Particle Physics Reference Library, Volume 3: Accelerators and Colliders](https://link.springer.com/book/10.1007/978-3-030-34245-6)
+- [Introduction to Scientific Programming with Python](https://link.springer.com/book/10.1007/978-3-030-50356-7)
+- [Programming for Computations - Python: A Gentle Introduction to Numerical Simulations with Python 3.6](https://link.springer.com/book/10.1007/978-3-030-16877-3)
+- [Principles of Mechanics: Fundamental University Physics](https://link.springer.com/book/10.1007/978-3-030-15195-9)
+- [Foundations of Quantum Theory: From Classical Concepts to Operator Algebras](https://link.springer.com/book/10.1007/978-3-319-51777-3)
+- [Particle Accelerator Physics](https://link.springer.com/book/10.1007/978-3-319-18317-6)
+- [Effective Theories in Physics: From Planetary Orbits to Elementary Particle Masses](https://link.springer.com/book/10.1007/978-3-642-34892-1)
+
 
 [^top-books-geometry]: 📚📚 See https://github.com/gcm256/geometry/blob/main/README.md#user-content-fn-3-11e4a8b0f8beb3dee4218ecb006a1c95
 [^top-books-elliptic-curves]: 📚📚 See 
@@ -249,7 +276,14 @@ Deep Indigo (2B2D8F)
 - 📖 [Arithmetic and Algebraic Geometry - A Mathematical Tribute to Yuri Manin](https://link.springer.com/book/10.1007/978-3-031-74134-0), Editors: Yuri Tschinkel, Springer, 2024.
 - [Borger's absolute geometry - nLab](https://ncatlab.org/nlab/show/Borger%27s+absolute+geometry)
 - [L-functions and random matrices](https://arxiv.org/abs/math/0005300), J. Brian Conrey
+- [Riemann’s hypothesis](https://doi.org/10.1007/978-88-7642-515-8_6), Brian Conrey (2015)
+  In: Colloquium De Giorgi 2013 and 2014, pp 109–117, Umberto Zannier (eds). Publications of the Scuola Normale Superiore, vol 5. Edizioni della Normale, Pisa.
+    - ❌🔗❌ ["Riemann's Hypothesis" - Brian Conrey](https://tinyurl.com/conrey90)
 - [The Riemann Hypothesis and Prime Numbers -- A simple Introduction](https://arxiv.org/abs/2611.25753v2), Stephan Rosebrock
+- [The Music of the Primes.pdf](https://math216.wordpress.com/wp-content/uploads/2026/11/the-music-of-the-primes.pdf), Alessandro Maria Masullo
+  - See also: [TMOTP - The Original Post](https://sites.google.com/view/tmotp/original-post)
+    - [The Music of the Primes (View on Google Drive)](https://drive.google.com/file/d/1wZYdHF0j63xRTlt0-MDTctX0xhuiBXp3/view)
+    - [Statement of November 22, 2026 (View on Google Drive)](https://drive.google.com/file/d/1IeXAs1jGyr5xx5i4RcrNAYj_Lr0jlFi-/view)
 - [A detailed proof of the Chudnovsky formula with means of basic complex analysis -- Ein ausführlicher Beweis der Chudnovsky-Formel mit elementarer Funktionentheorie](https://arxiv.org/abs/1809.00533), Lorenz Milla
 
 ----
