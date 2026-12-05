@@ -38,6 +38,8 @@ These are Text and non-YouTube resources.
 
 <img width="957" height="548" alt="image" src="https://github.com/user-attachments/assets/b9341e0b-cdce-4bca-ad17-3d1bfd6d73ad" />
 
+See https://youtu.be/3fe_ZAzSExY?list=PL300nJOfVNKZH3H-2J_g1bZRYOx-dQUp3&t=2276
+
 ### 📙 [Springer Undergraduate Mathematics Series](https://link.springer.com/series/3423) (SUMS)
 - 📙 [Elements of Abstract Analysis](https://link.springer.com/book/10.1007/978-1-4471-0179-6) by Mícheál Ó Searcóid
 - 📙 [Symmetries](https://link.springer.com/book/10.1007/978-1-4471-0243-4) by D. L. Johnson
@@ -48,7 +50,13 @@ These are Text and non-YouTube resources.
 ### ${\color{YellowOrange}\text{OPEN ACCESS}}$ 📙 [Undergraduate Texts in Mathematics](https://link.springer.com/series/0666) (UTM)
 - 📙 [Beginning in Algebraic Geometry](https://link.springer.com/content/pdf/10.1007/978-3-031-88819-9.pdf) by Emily Clader & Dustin Ross 
 
+- 🔍 [brand=Springer content-type=Book openAccess=true language=En discipline="mathematics","physics"](https://link.springer.com/search?query=&content-type=Book&openAccess=true&dateFrom=&dateTo=&language=En&facet-discipline=%22physics%22&facet-discipline=%22mathematics%22&brand=Springer&sortBy=relevance)
 
+- https://www.springernature.com/gp/open-science/journals-books/books
+
+- https://link.springer.com/brands/springer/books
+
+- https://link.springer.com/search?package=openaccess&facet-content-type=%22Book%22
 
 [^top-books-geometry]: 📚📚 See https://github.com/gcm256/geometry/blob/main/README.md#user-content-fn-3-11e4a8b0f8beb3dee4218ecb006a1c95
 [^top-books-elliptic-curves]: 📚📚 See 
@@ -179,6 +187,8 @@ Deep Indigo (2B2D8F)
 - https://hal.science/search/index/?q=domain_t:math
 - https://projecteuclid.org/browse
 - https://github.com/ddosecrets
+- [DOAB: The Directory of Open Access Books — Over 112,000 peer-reviewed books](https://doabooks.org/)
+- [Mathematics — Open textbooks for undergraduate mathematics](https://openaccesstexts.com/math/)
 
 ----
 
@@ -238,6 +248,9 @@ Deep Indigo (2B2D8F)
 - 📖 [A Course in Mathematical Logic for Mathematicians](https://math.uchicago.edu/~shmuel/lg-readings/Manin,%20Logic%20for%20Mathematicians.pdf), Yuri I. Manin
 - 📖 [Arithmetic and Algebraic Geometry - A Mathematical Tribute to Yuri Manin](https://link.springer.com/book/10.1007/978-3-031-74134-0), Editors: Yuri Tschinkel, Springer, 2024.
 - [Borger's absolute geometry - nLab](https://ncatlab.org/nlab/show/Borger%27s+absolute+geometry)
+- [L-functions and random matrices](https://arxiv.org/abs/math/0005300), J. Brian Conrey
+- [The Riemann Hypothesis and Prime Numbers -- A simple Introduction](https://arxiv.org/abs/2611.25753v2), Stephan Rosebrock
+- [A detailed proof of the Chudnovsky formula with means of basic complex analysis -- Ein ausführlicher Beweis der Chudnovsky-Formel mit elementarer Funktionentheorie](https://arxiv.org/abs/1809.00533), Lorenz Milla
 
 ----
 
