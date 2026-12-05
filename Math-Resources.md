@@ -12,6 +12,7 @@ These are Text and non-YouTube resources.
 
 #### 📚 Abstract Algebra & Algebraic Geometry 📚
 - 📖 "Abstract Algebra" by David S. Dummit and Richard M. Foote.
+- 📖 [A Concrete Introduction to Higher Algebra](https://link.springer.com/book/10.1007/978-1-4684-0065-6) by Lindsay Childs
 
 ### 📚 Elliptic Curves 📚 [^top-books-elliptic-curves]
 - Robert Bix — 📚 [Conics and Cubics: A Concrete Introduction to Algebraic Curves, 2nd Edition, 2006](https://link.springer.com/book/10.1007/0-387-39273-4)
@@ -32,6 +33,22 @@ These are Text and non-YouTube resources.
 - 📚 ["Quantum Field Theory, as Simply as Possible"](https://books.google.mk/books?id=uex8EAAAQBAJ) by Anthony Zee.
   - https://press.princeton.edu/books/hardcover/9780691174297/quantum-field-theory-as-simply-as-possible
   - https://sackett.net/ZeeQFTSimply.pdf 
+
+----
+
+<img width="957" height="548" alt="image" src="https://github.com/user-attachments/assets/b9341e0b-cdce-4bca-ad17-3d1bfd6d73ad" />
+
+### 📙 [Springer Undergraduate Mathematics Series](https://link.springer.com/series/3423) (SUMS)
+- 📙 [Elements of Abstract Analysis](https://link.springer.com/book/10.1007/978-1-4471-0179-6) by Mícheál Ó Searcóid
+- 📙 [Symmetries](https://link.springer.com/book/10.1007/978-1-4471-0243-4) by D. L. Johnson
+- 📙 [Geometry](https://link.springer.com/book/10.1007/978-1-4471-0325-7) by Roger Fenn
+
+----
+
+### ${\color{YellowOrange}\text{OPEN ACCESS}}$ 📙 [Undergraduate Texts in Mathematics](https://link.springer.com/series/0666) (UTM)
+- 📙 [Beginning in Algebraic Geometry](https://link.springer.com/content/pdf/10.1007/978-3-031-88819-9.pdf) by Emily Clader & Dustin Ross 
+
+
 
 [^top-books-geometry]: 📚📚 See https://github.com/gcm256/geometry/blob/main/README.md#user-content-fn-3-11e4a8b0f8beb3dee4218ecb006a1c95
 [^top-books-elliptic-curves]: 📚📚 See 
