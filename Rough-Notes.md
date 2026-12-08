@@ -29,7 +29,8 @@
       - [Cubic Curve](https://en.wikipedia.org/wiki/Plane_cubic_curve)
       - [Dual Curve](https://en.wikipedia.org/wiki/Dual_curve)
       - [Space Curve](https://en.wikipedia.org/wiki/Curve#Space_curve)
-      - [Differential Transforms Of Plane Curves](https://en.wikipedia.org/wiki/Template:Differential_transforms_of_plane_curves)
+      - [Differential Transforms Of Plane Curves](https://en.wikipedia.org/wiki/Template:Differential_transforms_of_plane_curves) &
+        [Differential Geometry](https://mathworld.wolfram.com/topics/DifferentialGeometry.html)
       - [Polar Curve](https://en.wikipedia.org/wiki/Polar_curve)
       - [Reciprocation](https://en.wikipedia.org/wiki/Reciprocation_(geometry)) & [Reciprocal Curve](https://mathworld.wolfram.com/ReciprocalCurve.html) /
         [Inversion](https://mathworld.wolfram.com/Inversion.html) & [Inverse Curve](https://mathworld.wolfram.com/InverseCurve.html) /
@@ -55,7 +56,8 @@
       - [Motivic L-Function L(M,s)](https://en.wikipedia.org/wiki/Motivic_L-function)
       - {Lᴋ(s,𝜓), L(s,ρ), L(E,s)} ⊂ L(M,s) ⊂ L(s,π)
     - [Langlands Reciprocity](https://mathworld.wolfram.com/LanglandsReciprocity.html)
-    - [Riemann Hypothesis](https://mathworld.wolfram.com/RiemannHypothesis.html) & [Particular Values of Riemann Zeta Function](https://en.wikipedia.org/wiki/Particular_values_of_the_Riemann_zeta_function)[^1][^2]
+    - [Riemann Hypothesis](https://mathworld.wolfram.com/RiemannHypothesis.html) &
+      [Particular Values of Riemann Zeta Function](https://en.wikipedia.org/wiki/Particular_values_of_the_Riemann_zeta_function)[^1][^2]
       - [RH for Curves over Finite Fields](https://en.wikipedia.org/wiki/Riemann_hypothesis_for_curves_over_finite_fields)
         (For any smooth, projective algebraic curve, including Elliptic Curves)
       - [Generalized RH](https://mathworld.wolfram.com/GeneralizedRiemannHypothesis.html) (https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis)
@@ -67,7 +69,8 @@
     - [Boolean Algebras](https://ncatlab.org/nlab/show/Boolean+algebra)
     - [Heyting Algebras](https://ncatlab.org/nlab/show/Heyting+algebra)
 
-5. **QFT**, **Particle Physics**[^5], **Symmetry Groups**[^4] (Abstract Algebra, Group Theory), **Astronomy/Cosmology**, **Special & General Relativity**:
+4. **QFT**, **Particle Physics**[^5], **Symmetry Groups**[^4] (Abstract Algebra, Group Theory), **Astronomy/Cosmology**, **Special &
+   [General Relativity](https://mathworld.wolfram.com/topics/GeometricRelativity.html)**:
     - [Lie Algebras](https://ncatlab.org/nlab/show/Lie+algebra) & Lie [Groups](https://ncatlab.org/nlab/show/Lie+group)
       - They are different:
         - A **Lie Group** is a Group.
@@ -726,6 +729,32 @@ Up to isomorphism, the {FSG} portion of PSL(2,ℤ) (Modular Group) is strictly &
 - https://en.wikipedia.org/wiki/Free_object#List_of_free_objects
   - https://en.wikipedia.org/wiki/Free_group
     - https://en.wikipedia.org/wiki/Free_abelian_group
+
+----
+
+#### See also:
+- https://mathworld.wolfram.com/search/index.html?query=symmetry&start=1&limit=10&collection=mathworld
+- https://mathworld.wolfram.com/topics/GeneralGroupTheory.html
+- https://mathworld.wolfram.com/topics/GroupTheory.html
+- https://mathworld.wolfram.com/GroupTheory.html
+- https://mathworld.wolfram.com/topics/LieGroups.html
+----
+- https://mathworld.wolfram.com/UnitaryGroup.html
+- https://mathworld.wolfram.com/GeneralUnitaryGroup.html
+- https://mathworld.wolfram.com/SpecialUnitaryGroup.html
+- https://mathworld.wolfram.com/ProjectiveGeneralUnitaryGroup.html
+- https://mathworld.wolfram.com/ProjectiveSpecialUnitaryGroup.html
+----
+- https://mathworld.wolfram.com/OrthogonalGroup.html
+- https://mathworld.wolfram.com/GeneralOrthogonalGroup.html
+- https://mathworld.wolfram.com/SpecialOrthogonalGroup.html
+- https://mathworld.wolfram.com/ProjectiveGeneralOrthogonalGroup.html
+- https://mathworld.wolfram.com/ProjectiveSpecialOrthogonalGroup.html
+----
+- https://mathworld.wolfram.com/GeneralLinearGroup.html
+- https://mathworld.wolfram.com/SpecialLinearGroup.html
+- https://mathworld.wolfram.com/ProjectiveGeneralLinearGroup.html
+- https://mathworld.wolfram.com/ProjectiveSpecialLinearGroup.html
 
 ----
 
