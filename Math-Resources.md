@@ -57,6 +57,9 @@ See https://youtu.be/3fe_ZAzSExY?list=PL300nJOfVNKZH3H-2J_g1bZRYOx-dQUp3&t=2276
 > [!NOTE]
 > - 🔍 [brand=Springer & content-type=Book & openAccess=true & language=En & discipline="mathematics","physics"](https://link.springer.com/search?query=&content-type=Book&openAccess=true&dateFrom=&dateTo=&language=En&facet-discipline=%22physics%22&facet-discipline=%22mathematics%22&brand=Springer&sortBy=relevance)
 >
+> - 🔍 [Search OpenAccess Mathematics Books](https://link.springer.com/search?package=openaccess&query=&content-type=Book&dateFrom=&dateTo=&language=En&facet-discipline=%22Mathematics%22&sortBy=relevance)
+> - 🔍 [Search OpenAccess Physics Books](https://link.springer.com/search?package=openaccess&query=&content-type=Book&dateFrom=&dateTo=&language=En&facet-discipline=%22Physics%22&sortBy=relevance)
+> 
 > - https://www.springernature.com/gp/open-science/journals-books/books
 >
 > - https://link.springer.com/brands/springer/books
@@ -83,6 +86,11 @@ See https://youtu.be/3fe_ZAzSExY?list=PL300nJOfVNKZH3H-2J_g1bZRYOx-dQUp3&t=2276
 - [Foundations of Quantum Theory: From Classical Concepts to Operator Algebras](https://link.springer.com/book/10.1007/978-3-319-51777-3)
 - [Particle Accelerator Physics](https://link.springer.com/book/10.1007/978-3-319-18317-6)
 - [Effective Theories in Physics: From Planetary Orbits to Elementary Particle Masses](https://link.springer.com/book/10.1007/978-3-642-34892-1)
+- [Model and Mathematics: From the 19th to the 21st Century](https://link.springer.com/book/10.1007/978-3-030-97833-4)
+- [Metric Algebraic Geometry](https://link.springer.com/book/10.1007/978-3-031-51462-3)
+- [Mathematical Surprises](https://link.springer.com/book/10.1007/978-3-031-13566-8)
+- [Atomic Physics for Everyone](https://link.springer.com/book/10.1007/978-3-031-69507-0)
+- [Quark-Gluon Plasma: 50 Years and Beyond](https://link.springer.com/book/10.1007/978-3-032-27608-7)
 
 
 [^top-books-geometry]: 📚📚 See https://github.com/gcm256/geometry/blob/main/README.md#user-content-fn-3-11e4a8b0f8beb3dee4218ecb006a1c95
