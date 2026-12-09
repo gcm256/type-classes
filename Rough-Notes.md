@@ -333,10 +333,18 @@ While the _entire_ curve isn't a vector space, we can construct vector spaces if
 > **3. The Geometric Failure:** An elliptic curve simply cannot hold that many $p$-torsion points. Over _any_ field of characteristic $p$,
 > the $p$-torsion subgroup $E[p]$ has a size of either $p$ (if the curve is ordinary) or $1$ (if the curve is supersingular).
 > When $q \neq p$, it can never match the size of the entire curve, which Hasse's Theorem dictates is roughly around $q$ points.
-> Even when $q = p$ and the numbers align perfectly (Size of Curve = Size of Field = $p$), we will hit the deeper, unyielding architectural roadblock:
-> the fundamental incompatibility of the scalar multiplication rules between the curve and its ambient field. The **distributive law**, required for
+> Even when $q = p$ and the numbers align perfectly (Size of Curve = Size of Base Field of Curve = $p$), we will hit the deeper, unyielding architectural roadblock:
+> the fundamental incompatibility of the scalar multiplication rules between the curve and its base field. The **distributive law**, required for
 > vector spaces, will not work for the curve ie $(a \cdot b) \cdot P$ and $a \cdot (b \cdot P)$ won't be always equal. This is because, the $a \cdot b$
-> on the LHS (computed on the ambient field via modular arithmetic), when applied on $P$, may not match the RHS (first applying $b$, then $a$).
+> on the LHS (computed on the base field via modular arithmetic), when applied on $P$, may not match the RHS (first applying $b$, then $a$).
+>
+> ❇️ The **base field** is the field $K$ over which the EC is defined. It is also called as:
+> - **Field of definition**: Used when we want to emphasize _where the coefficients of the defining equation live_ (as opposed to a larger coordinate field $L \supseteq K$
+>   where we might look for points $`E(L)`$).
+> - **Coefficient field**: Straightforward and unambiguous—the field from which the equation's coefficients are taken.
+> - **Constant field** _(in function-field / arithmetic-geometry contexts)_: Sometimes used when $K$ is the base field of constants inside a larger function field
+>   like $K(t)$ or $𝔽_q(C)$.
+> - Ambient field: Used informally.
 
 ----
 
@@ -393,13 +401,16 @@ For practical convenience, we have subdivided them as:
 - **Binary Fields** ($m ≠ 1 \text{ AND } p = 2$)
 - **Extension Fields** (otherwise: $m ≠ 1 \text{ AND } p > 2$)
 
-| $\underbrace{\text{EC-group Type}}_\downarrow \mid \text{Field } K \to$ | $F_p$ (Prime) | $F_{p^m}$ (Extension) | $F_{2^m}$ (Binary) | Infinite |
+| $\underbrace{\text{EC-group Type}}_\downarrow \mid \text{Field } K \to$ | $F_p$ (Prime) | $F_{p^m}$ (Extension) | $F_{2^m}$ (Binary) | Infinite (eg $ℚ$, $ℂ$, $`𝔽q(t)`$) |
 |----   |----   |----   |----   |----   |
-| 1     | Possible? <br> Example: <br> ECC Strength: | | | |
-| 2     | | | | |
-| 3     | | | | |
-| 4     | | | | |
-| 8     | | | | |
+| 1     | **Possible?** Yes <br><br> **Example**: $y^2 = x^3 + x + 6$ over $𝔽_{11}$ (order $5$, cyclic) <br><br> **ECC Strength**: **Strong (Standard)** when group order has a large prime factor and avoids weak curve classes (e.g., anomalous $`\#E(𝔽_p)=p`$ or MOV/pairing-vulnerable curves). | **Possible?** Yes <br><br> **Example**: Curve over $𝔽_{p^m}$ with prime or cyclic group order <br><br> **ECC Strength**: Strong (Standard) for large prime-order cyclic groups/subgroups with secure ECDLP parameters. | **Possible?** Yes <br><br> **Example**: Binary curve over $𝔽_{2^m}$ with cyclic group / large prime subgroup <br><br> **ECC Strength**: Strong (Standard) in hardware/constrained settings when parameters avoid Weil/GHS descent and small-subgroup attacks. | **Possible?** Yes (e.g., over $ℚ$ with rank $r=0$ and cyclic torsion like $ℤ_5$) <br><br> **Example**: Curve over $ℚ$ with $E(ℚ)_{\text{tors}} \cong ℤ_5$, rank $0$ <br><br> **ECC Strength**: Not used for standard ECC (not a finite fixed-width cryptographic group; rational point arithmetic/encoding is impractical for ECDH/ECDSA). |
+| 2     | **Possible?** Yes <br><br> **Example**: $y^2 = x^3 - x$ over $𝔽_5$ ($E(𝔽_5) \cong ℤ_2 \times ℤ_4$, non-cyclic) <br><br> **ECC Strength**: Conditional / Subgroup-only: Full group is non-cyclic, so ECC operates in a large prime-order cyclic subgroup; watch for small-subgroup / Pohlig–Hellman risks if cofactor is large. | **Possible?** Yes <br><br> **Example**:Curve over $𝔽_{p^m}$ with $E(𝔽_{p^m}) \cong ℤ_n \times ℤ_n$ ($`n>1`$) <br><br> **ECC Strength**: Conditional / Subgroup-only: Safe only if restricted to a cryptographically strong prime-order cyclic subgroup. | **Possible?** Yes <br><br> **Example**: Binary curve over $𝔽_{2^m}$ with non-cyclic order (e.g., $`ℤ_2 \times ℤ_{2k}`$) <br><br> **ECC Strength**: Strength: Conditional / Subgroup-only: Safe only within a large prime-order cyclic subgroup with proper cofactor handling. | **Possible?** Yes <br><br> **Example**: $y^2 = x^3 - x$ over $ℚ$ ($`E(ℚ) \cong ℤ_2 \times ℤ_2`$) <br><br> **ECC Strength**: Not used for standard ECC (no fixed-bit-length finite cryptographic group structure for standard ECDLP primitives). |
+| 3     | **Possible?** ❌ | **Possible?** ❌ | **Possible?** ❌ | **Possible?** Yes <br><br> **Example**: $y^2 + y = x^3 - x$ over $ℚ$ ($E(ℚ) \cong ℤ$, rank $1$, trivial torsion) <br><br> **ECC Strength**: Broken / Impractical for ECC: Unbounded coordinates over $ℚ$ or exponential polynomial degree growth over $𝔽_q(t)$. |
+| 4     | **Possible?** ❌ | **Possible?** ❌ | **Possible?** ❌ | **Possible?** Yes <br><br> **Example**: Curve over $ℚ$ with rank $r \ge 2$ (e.g., $`E(ℚ) \cong ℤ^2`$) <br><br> **ECC Strength**: Broken / Impractical for ECC: Coordinate/degree blowup, unknown rank structure, and non-finite group order. |
+| 8     | **Possible?** ❌ | **Possible?** ❌ | **Possible?** ❌ | **Possible?** Yes <br><br> **Example**: $E(ℂ)$ or $E(\overline{𝔽}_p)$ (infinitely many torsion points of all orders; not finitely generated) <br><br> **ECC Strength**: Broken / Impractical for ECC: Infinite, non-finitely-generated group; unsuitable for standard fixed-width ECC. |
+
+🔆🔆 EC of Types 3, 4, and 8 are impossible (❌) over $𝔽_p$, $𝔽_{p^m}$, and $𝔽_{2^m}$ 
+because any elliptic curve over a finite field has finitely many points (and every finite group is finitely generated).
 
 ----
 
