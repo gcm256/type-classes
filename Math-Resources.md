@@ -293,6 +293,7 @@ Deep Indigo (2B2D8F)
     - [The Music of the Primes (View on Google Drive)](https://drive.google.com/file/d/1wZYdHF0j63xRTlt0-MDTctX0xhuiBXp3/view)
     - [Statement of November 22, 2026 (View on Google Drive)](https://drive.google.com/file/d/1IeXAs1jGyr5xx5i4RcrNAYj_Lr0jlFi-/view)
 - [A detailed proof of the Chudnovsky formula with means of basic complex analysis -- Ein ausführlicher Beweis der Chudnovsky-Formel mit elementarer Funktionentheorie](https://arxiv.org/abs/1809.00533), Lorenz Milla
+  - See ⏯️ [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/ltxF_f3neXI?list=PL300nJOfVNKZH3H-2J_g1bZRYOx-dQUp3&t=1255)[Special values of L-functions (RH Saga S1E9) @ t=20m55s](https://youtu.be/ltxF_f3neXI?list=PL300nJOfVNKZH3H-2J_g1bZRYOx-dQUp3&t=1255)
 
 ----
 
