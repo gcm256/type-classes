@@ -46,6 +46,27 @@ fmap = \f xs -> xs >>= (\x -> return (f x))           -- Defn of >>=
 
 - [Order Theory](https://en.wikipedia.org/wiki/Template:Order_theory) & [Coding Theory](https://en.wikipedia.org/wiki/Template:Discrete_mathematics_topics)
 
+
+### Symmetries Linking Continuous with Discrete in Math & Physics:
+
+| Area                  | Continuous/Analytic   | Link                    | Discrete/Algebraic |
+|----                   |----                   |----                     |----      |
+| QFT                   | Fields                | Symmetry Groups         | Particles |
+| QM                    | Wave Functions        | Quantization Operators  | Energy Levels / Eigenstates |
+| Number Theory         | Analytic Num Theory   | L-functions             | Algebraic Num Theory |
+| Algebraic Geometry    | Geometry              | L-functions, Scheme Theory / Functor of Points | Algebra |
+| Langlands Reciprocity | Automorphic           | Matching L-functions    | Motivic |
+| Langlands Program     | Number Theory         | Automorphic L-functions | Representation Theory |
+| Geometric Langlands   | Algebraic Geometry    | Matching Categories     | Representation Theory |
+| Algebraic Topology    | Topology              | Homology & Homotopy Functors | Abstract Algebra (Group Theory & Ring Theory) |
+| Geometric (Clifford) Algebra | Rotational Topology & Geometry, Complex Vector Spaces | Linear Algebra & Matrices | Spinors |
+| Lie Theory            | Continuous Lie Groups | Representation Theory   | Discrete Weight Lattices |
+| Elliptic Curves       | Analytic Rank         | BSD                     | Algebraic Rank |
+
+See ⏯️ [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/-OxVsVUesSc?list=PL300nJOfVNKZH3H-2J_g1bZRYOx-dQUp3&t=1410)
+[L-functions and Quantum Field Theory (RH Saga S1E10) @ t=23m30s](https://youtu.be/-OxVsVUesSc?list=PL300nJOfVNKZH3H-2J_g1bZRYOx-dQUp3&t=1410)
+
+
 ----
 
 > [!TIP]
