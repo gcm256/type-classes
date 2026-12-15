@@ -12,14 +12,102 @@
 | **$p$-Adic Systems ($ℤ_p, ℚ_p$)** | Complete Valuation Ring / Field | **Inverted:** Only $p$ remains prime; all other standard primes become invertible units. |
 | **Modular Rings (ℤ/nℤ)** | Finite Ring | Governed by zero divisors and ideals; primality maps to prime ideals linked to the prime factors of $n$. |
 | **Finite Fields ($𝔽_q$)** | Finite Field | **Element factorization vanishes** (all non-zero elements are units); **polynomial factorization** over $`𝔽_q[x]`$ takes center stage. |
-| **Number Fields** (e.g., ℚ(√d) ) | Algebraic Number Field | **Field structure:** Element factorization is trivial (all non-zero elements are units). Its associated **Ring of Integers ($𝓞_K$)** governs ideal factorization. |
-| **Function Fields** (e.g., $F(t)$ ) | Algebraic Function Field | Geometric twin to number fields; "primes" correspond to points/places on algebraic curves. |
+| **Number Fields** (e.g., ℚ, ℚ(√d) ) | Algebraic Number Field | **Field structure:** Element factorization is trivial (all non-zero elements are units). Its associated **Ring of Integers ($𝓞_K$)** governs ideal factorization. |
+| **Function Fields** (e.g., $`K(t)`$, $`K(C)`$) | 1D Algebraic Function Field | Geometric twin to number fields; element factorization is trivial, while "primes" (places) correspond to irreducible polynomials plus $`\infty`$ for $`K(t)`$ (genus $`0`$), or points/places on an irreducible curve $`C`$ for finite extensions $`K(C)`$. _($`K(t)`$ is Purely Transcendental Field Extension of $`K`$. It is the field of fractions of $`K[t]`$. And $`K(C)`$ is Finite Extension of $`K(t)`$)._ |
+| **Formal Laurent Series Fields ($`F((x))`$)** | Complete Discretely Valued Field _(Non-Archimedean Local Field if $`F = 𝔽_q`$)_ | Field of fractions of $`F[[x]]`$; element factorization is trivial (all non-zero elements are units), while valuation is determined by the lowest power of $`x`$. |
+| **Multivariate Rational Function Fields ($`K(t_1, \dots, t_n)`$)** | Higher-Dimensional Function Field _(Transcendence Degree $`n`$)_ | Field of fractions of $`K[t_1, \dots, t_n]`$; "primes" correspond to codimension-$`1`$ subvarieties (hypersurfaces) rather than individual points. |
+| **Quotient Polynomial Rings ($`K[x]/(f(x))`$)** | Finite-Dimensional Algebra _(Finite Field $`𝔽_{p^m}`$ if $`K=𝔽_p`$ and $`f`$ irreducible)_ | Arithmetic is taken modulo $`f(x)`$; behaves as a field if and only if $`f(x)`$ is irreducible, otherwise splits into zero divisors governed by the prime factors of $`f(x)`$. |
+| **Archimedean Local Fields ($`ℝ, ℂ`$)** | Complete Archimedean Field | Metric completions of $`ℚ`$ at the infinite place; element factorization is completely trivial (all non-zero elements are units) with no discrete valuation or prime ideals. |
 | **Quadratic Integer Rings** (ℤ[√d]) | Ring of Quadratic Integers | Split into **UFDs** (e.g., Gaussian integers $ℤ[i]$) and **Non-UFDs** (e.g., $ℤ[\sqrt{-5}]$ where unique factorization fails). |
 | **Rings of Integers ($𝓞_K$)** | Dedekind Domain | Generalization of quadratic rings; element unique factorization fails, but **ideal factorization** always succeeds. |
 | **Localizations ($ℤ_{(p)}$)** | Local Ring | Zooms in on a single prime $p$ by making all denominators coprime to $p$ invertible, stripping away other prime factors. |
 | **Adele Rings ($𝔸_K$)** | Topological Ring | Glues all local fields ($ℚ_p$ and ℝ/ℂ) together to study global-local arithmetic simultaneously. |
 | **Non-Commutative Rings** (e.g., Hurwitz Quaternions) | Non-Commutative Domain | Multiplication order matters ($AB \neq BA$); requires specialized frameworks for left- and right-factorization and primality. |
 
+### 🔆 Finite/Infinite vs. Algebraic/Transcendental Field Extensions:
+
+- Order $`\left|K\right|`$: Total number of elements in $K$
+- Degree $`[L:K]`$ (of an extension $`L/K`$): Vector space dimension of $L$ over $K$
+- Characteristic $`\text{char}(K)`$: Smallest positive integer $p$ such that $`\underbrace{1 + 1 + \dots + 1}_{p} = 0`$ (or $0$⁠ if never)
+
+#### Example
+
+For Finite Field $`𝔽_{p^m}`$:
+- Order = $p^m$
+- Degree = $m$
+- Characteristic = $p$
+
+A Field Extension can be:
+1. Finite-degree & Algebraic
+2. Infinite-degree & Transcendental
+3. Infinite-degree & Algebraic
+4. ❌ Finite-degree & Transcendental ❌ Impossible (A transcendental element forces infinite dimension/degree)
+
+```math
+🔆 K \subset K(t) \subset K(C) 🔆
+```
+
+----
+
+### Multivariate Function Fields: $`K(t_1, \dots, t_n)`$ vs. $`K[x_1, \dots, x_n]`$
+
+$`K(t_1, \dots, t_n)`$ is the **multivariate rational function field**, which is the exact field-of-fractions counterpart to the multivariate polynomial ring $`K[x_1, \dots, x_n]`$.
+
+#### 1. Algebraic Relationship
+- **Multivariate Polynomial Ring ($`K[x_1, \dots, x_n]`$):** All polynomials in $`n`$ independent variables with coefficients in $`K`$ (e.g., $`x_1^2 + 3x_1x_2 - x_3`$).
+  It is a ring, not a field, because you cannot divide by non-constant polynomials.
+- **Multivariate Rational Function Field ($`K(t_1, \dots, t_n)`$):** All ratios of multivariate polynomials, where $`t_1, \dots, t_n`$ are $`n`$ algebraically independent
+  (transcendental) variables:
+
+```math
+\frac{P(t_1, \dots, t_n)}{Q(t_1, \dots, t_n)}, \quad \text{where } P, Q \in K[t_1, \dots, t_n] \text{ and } Q \neq 0
+```
+
+#### 2. Geometric Dimension
+Increasing the number of independent variables increases the dimension of the underlying geometric space:
+- **$`n = 1`$ ($`K(t_1)`$):** Function field of the projective line $`ℙ^1_K`$ (dimension $`1`$ — a **curve**).
+- **$`n = 2`$ ($`K(t_1, t_2)`$):** Function field of the projective plane $`ℙ^2_K`$ (dimension $`2`$ — a **surface**).
+- **General $n$ ($`K(t_1, \dots, t_n)`$):** Function field of $`n`$-dimensional projective space $`ℙ^n_K`$ (or affine space $`𝔸^n_K`$).
+
+#### 3. General Multivariate Function Fields ($`K(V)`$)
+Just like in the $`1`$-variable case, $`K(t_1, \dots, t_n)`$ is the **rational** (simplest) multivariate function field. 
+Taking a **finite algebraic extension** of $`K(t_1, \dots, t_n)`$—by adjoining a variable $`y`$ satisfying an irreducible polynomial equation $`F(t_1, \dots, t_n, y) = 0`$—gives
+**$`K(V)`$**, the general function field of an $`n`$-dimensional algebraic variety $`V`$.
+
+#### Summary Comparison
+
+| Variables | Polynomial Ring | Rational Function Field | General Variety Function Field | Geometric Dimension |
+| :--- | :--- | :--- | :--- | :--- |
+| **$1$ variable** | $`K[t]`$ | $`K(t)`$ | $`K(C)`$ _(curve)_ | $`1`$D |
+| **$2$ variables** | $`K[t_1, t_2]`$ | $`K(t_1, t_2)`$ | $`K(S)`$ _(surface)_ | $`2`$D |
+| **$n$ variables** | $`K[t_1, \dots, t_n]`$ | $`K(t_1, \dots, t_n)`$ | $`K(V)`$ _($`n`$-dim variety)_ | $`n`$D |
+
+### Rational Function Field vs. General Function Field
+
+A **rational function field** is the simplest type of function field (corresponding to a genus-$`0`$ line or space), whereas a **general function field** can come from any curve or
+geometric variety (such as an elliptic curve). Every rational function field is a function field, but not every function field is rational.
+
+#### 1. Key Differences
+- **Rational Function Field ($`K(t)`$ or $`K(t_1, \dots, t_n)`$):**
+  - **Algebraic structure:** A purely transcendental extension of $`K`$—its elements are literally ratios of polynomials $`\frac{P(t)}{Q(t)}`$.
+  - **Geometric object:** The projective line $`ℙ^1_K`$ (genus $`0`$), or projective space $`ℙ^n_K`$.
+  - **No extra equations:** There are no algebraic relations connecting the variables.
+
+- **General Function Field ($`K(C)`$ or $`K(V)`$):**
+  - **Algebraic structure:** A **finite algebraic extension** of a rational function field—for example, $`K(t)[y] / (f(t, y))`$, where $`y`$ satisfies an irreducible polynomial equation.
+  - **Geometric object:** Any irreducible curve $`C`$ (of any genus $`g \ge 0`$, like an elliptic curve of genus $`1`$) or higher-dimensional variety $`V`$.
+  - **Extra equations:** Elements must obey the defining polynomial equation of the curve or variety (such as $`y^2 = t^3 + at + b`$).
+
+#### 2. Side-by-Side Comparison
+
+| Feature | Rational Function Field | General Function Field |
+| :--- | :--- | :--- |
+| **Notation** | $`K(t)`$ _(or $`K(t_1, \dots, t_n)`$)_ | $`K(C)`$ _(or $`K(V)`$)_ |
+| **Algebraic Definition** | Purely transcendental extension of $`K`$ | Finitely generated extension of $`K`$ (finite extension of $`K(t)`$ in $`1`$D) |
+| **Geometric Space** | Projective line $`ℙ^1_K`$ (**genus $`0`$**) | Any irreducible curve $`C`$ (**any genus $`g \ge 0`$**) |
+| **Example** | $`𝔽_q(t)`$ or $`ℂ(t)`$ | $`𝔽_q(t)[y]/(y^2 - t^3 - at - b)`$ |
+
+----
 
 ## Generalization of [Reciprocity Laws](https://en.wikipedia.org/wiki/Reciprocity_law)
 
@@ -626,7 +714,398 @@ E.torsion_points()
 | **Residue Fields** | **Finite Fields** *(Characteristic $`p`$)* | $`𝔽_p`$, $`𝔽_q`$ | **Discrete & Finite** (trivial metric only; neither local nor global) | **Single Intersection:** What you get when you reduce a non-Archimedean local field mod $p$ (or $`t=0`$). |
 
 > [!NOTE]
-> 🔆 An Archimedean field of characteristic $p$ is mathematically impossible.
+> - 🔆 An Archimedean field of characteristic $p$ is mathematically impossible.
+> - 🔆 Any **_finite_** extension $L$ of field $K$, maintains the exact same classification as $K$.
+> - 🔆 $K(t)$: Function field of a line (genus-0 curve) over $K$.
+>   - 🔆 $K(C)$: Finite extension of $K(t)$. Function field of a general curve $C$ over $K$.
+
+> [!IMPORTANT]
+> Ostrowski's Theorem proves that $ℝ$, $ℂ$⁠, $`ℚ_p`$⁠, and $`𝔽_q((t))`$ (and their finite extensions) are the only local fields that can ever exist.
+
+----
+
+### Concrete Examples Across Different Base Fields $`K`$
+
+| Base Field ($`K`$) | Simplest Curve ($`ℙ^1_K`$) | Its Function Field ($`K(t)`$) | Function Field of a General Curve $`C`$ |
+| :--- | :--- | :--- | :--- |
+| **$`K`$** | Projective line $`ℙ^1_K`$ | $`K(t)`$ | $`K(C)`$ (finite extension of $`K(t)`$) |
+| **$`ℂ`$** | Riemann sphere $`ℙ^1_ℂ`$ | $`ℂ(t)`$ | $`ℂ(C)`$ (finite extension of $`ℂ(t)`$) |
+| **$`ℝ`$** | Real projective line $`ℙ^1_ℝ`$ | $`ℝ(t)`$ | $`ℝ(C)`$ (finite extension of $`ℝ(t)`$) |
+| **$`ℚ`$** | Rational projective line $`ℙ^1_ℚ`$ | $`ℚ(t)`$ | $`ℚ(C)`$ (finite extension of $`ℚ(t)`$) |
+| **$`𝔽_q`$** | Finite projective line $`ℙ^1_{𝔽_q}`$ | $`𝔽_q(t)`$ | $`𝔽_q(C)`$ (finite extension of $`𝔽_q(t)`$) |
+
+> [!NOTE]
+> 
+> - 🔆 Rational function field over $`K`$ $\equiv$ Function field of a line (genus-0 curve) over $`K`$
+>   - LHS is **Algebraic Structure**: What the elements look like algebraically (ratios of polynomials in one variable $`t`$).
+>   - RHS is **Geometric Origin**: What geometric space those functions live on (the projective line $`ℙ^1_K`$).
+>     - Note: "Rational" word is not used on RHS.
+> 
+> - 🔆 1D algebraic function field over $`K`$ $\equiv$ Function field of curve $`C`$ over $`K`$
+>   - **Algebraic view** ("1D algebraic function field over $`K`$" or "algebraic function field of one variable over $`K`$"): Defines $`K(C)`$ purely
+>     by its field structure—a finitely generated field extension of $`K`$ of transcendence degree $`1`$ (meaning a finite algebraic extension of $`K(t)`$).
+>   - **Geometric view** ("Function field of a curve $`C`$ over $`K`$"): Defines $`K(C)`$ as the field of rational functions living on a 1-dimensional algebraic variety
+>     (a curve $`C`$) defined over $`K`$.
+>
+> 
+> 🔆🔆 Both equivalences above hold for any field $`K`$ like $`C`$, $`ℝ`$, $`ℚ`$, $`𝔽_q`$ etc or their finite extension fields. 🔆🔆
+
+> [!IMPORTANT]
+> **Extensions of $`ℝ`$ and $`ℂ`$**
+>
+> Because $`ℂ`$ is **algebraically closed** (by the Fundamental Theorem of Algebra), every polynomial with complex coefficients already splits into linear factors over $`ℂ`$.
+>
+> - **Finite (or any algebraic) extensions of $`ℂ`$:** None exist besides $`ℂ`$ itself.
+> - **Finite (or any algebraic) extensions of $`ℝ`$:** The only options are $`ℝ`$ (degree $`1`$) and $`ℂ`$ (degree $`2`$).
+>   _(Note: The quaternions $`ℍ`$ have dimension $`4`$ over $`ℝ`$, but they are not commutative, so they are a division ring rather than a field.)_
+> * **Infinite (transcendental) extensions:** You can still adjoin variables to get function fields like $`ℝ(t)`$ and $`ℂ(t)`$, which are **neither** local nor global fields.
+
+----
+
+### Consolidated Reference: Function Fields Across Base Fields $`K`$
+
+| Base Field ($`K`$) | Rational Function Field ($`K(t)`$) | General Function Field ($`K(C)`$) | Global / Local Status | Algebraic Dim (over $`K`$) | Topological / Arithmetic Dim & "Surface" Explanation |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **$`K`$** | **Rational function field over $`K`$** <br>*(Function field of projective line $`ℙ^1_K`$, genus $`0`$)* | **1D algebraic function field over $`K`$** <br>*(Function field of curve $`C`$ over $`K`$)* | Depends on $`K`$ | $`1`$ *(Curve)* | Always a **1D curve** over $`K`$ (transcendence degree $`1`$). |
+| **$`ℂ`$** | **Rational function field over $`ℂ`$** <br>*(Function field of complex projective line / Riemann sphere $`ℙ^1_ℂ`$, genus $`0`$)* | **Function field of complex curve $`C`$** <br>*(Field of meromorphic functions on a compact Riemann surface)* | **Neither** | $`1`$ *(Curve)* | **2D real manifold (Riemann surface):** $`1`$ complex coordinate $`z = x + iy`$ splits into $`2`$ real coordinates $`(x, y)`$. |
+| **$`ℝ`$** | **Rational function field over $`ℝ`$** <br>*(Function field of real projective line / circle $`ℙ^1_ℝ`$, genus $`0`$)* | **Function field of real curve $`C`$** <br>*(Function field of a Klein surface)* | **Neither** | $`1`$ *(Curve)* | **1D real curve / 2D Klein surface:** Real points form a $`1`$D curve; complex points $`C(ℂ)`$ form a $`2`$D Riemann surface with conjugation symmetry. |
+| **$`ℚ`$** | **Rational function field over $`ℚ`$** <br>*(Function field of rational projective line $`ℙ^1_ℚ`$, genus $`0`$)* | **Function field of curve $`C`$ over $`ℚ`$** <br>*(Function field of an arithmetic surface)* | **Neither** | $`1`$ *(Curve)* | **Kronecker dim $`2`$ (Arithmetic surface):** $`1`$ geometric curve dimension $`+`$ $`1`$ arithmetic dimension from primes of $`ℤ`$. |
+| **$`𝔽_q`$** | **Rational global function field** <br>*(Function field of finite projective line $`ℙ^1_{𝔽_q}`$, genus $`0`$)* | **Global function field of curve $`C`$ over $`𝔽_q`$** | **Global Field** | $`1`$ *(Curve)* | **Kronecker dim $`1`$ (Never a surface):** Finite base $`𝔽_q`$ has dim $`0`$, so $`0 + 1 = 1`$. |
+
+----
+
+> [!IMPORTANT]
+> **Quick Rule of Thumb: Counting Dimensions ($`1`$D Curve vs. $`2`$D Surface)**
+>
+> In geometry, dimension directly determines the name: **Dimension $`1`$ = Curve**, and **Dimension $`2`$ = Surface**.
+>
+> - **Count over $`K`$:** $`K(C)`$ always has dimension $`1`$, so it is **always a curve** ($`1`$D).
+> - **Count real coordinates:** $`ℂ(C)`$ doubles its dimension ($`1 \times 2 = 2`$), becoming a **Riemann surface** ($`2`$D).
+> - **Count arithmetic primes:** $`ℚ(C)`$ adds $`+1`$ dimension for the primes of $`ℤ`$ ($`1 + 1 = 2`$), becoming an **arithmetic surface** ($`2`$D).
+
+
+----
+
+### How $`k(C)`$ is Built from $`k(t)`$
+
+Instead of substituting $`t = C`$, you get $`k(C)`$ by taking a **finite algebraic extension** of $`k(t)`$.
+
+Geometrically, every smooth curve $`C`$ can be projected onto the projective line $`ℙ^1`$ (whose function field is $`k(t)`$). Algebraically, this means you start with $`k(t)`$ and adjoin a **second** variable $`y`$ that satisfies the polynomial equation defining the curve $`C`$:
+
+```math
+k(C) \cong k(t)[y] / (f(t, y))
+```
+
+#### Concrete Examples
+* **The Projective Line ($`C = ℙ^1`$):** Here, the curve is just a straight line with one coordinate $`t`$. So $`𝔽_q(ℙ^1) = 𝔽_q(t)`$ and $`ℂ(ℙ^1) = ℂ(t)`$.
+* **An Elliptic Curve ($`C`$ defined by $`y^2 = t^3 + at + b`$):** You do not replace $`t`$ with $`C`$. Instead, you start with $`k(t)`$ and adjoin $`y = \sqrt{t^3 + at + b}`$.
+  * Over $`𝔽_q`$: $`𝔽_q(C) = 𝔽_q(t, y)`$ where $`y^2 = t^3 + at + b`$.
+  * Over $`ℂ`$: $`ℂ(C) = ℂ(t, y)`$ where $`y^2 = t^3 + at + b`$.
+
+| Notation | Meaning | What is inside the parentheses? |
+| :--- | :--- | :--- |
+| **$`k(t)`$** | Field of rational functions in one variable | A transcendental variable ($`t`$) |
+| **$`k(√2)`$** | Simple algebraic field extension | A specific algebraic element ($`√2`$) |
+| **$`k(C)`$** | Function field of a curve | A geometric space ($`C`$) |
+
+----
+
+### Existence of $`K(t)`$ and $`K(C)`$ for Any Field $`K`$
+
+1. **$K(t)$ always exists:** For **any** field $`K`$ whatsoever, you can form the polynomial ring $`K[t]`$ in one variable $`t`$, and then take its field of fractions to get $`K(t)`$, the field of rational functions over $`K`$. Its elements are ratios of polynomials:
+```math
+   \frac{a_n t^n + \dots + a_0}{b_m t^m + \dots + b_0}, \quad \text{where } a_i, b_j \in K \text{ and } b_m \neq 0
+```
+2. **$K(C)$ exists for any irreducible curve $C$ over $K$:** To form $`K(C)`$, you need an irreducible algebraic curve $`C`$ defined by polynomial equations with coefficients in $`K`$.
+   - **Algebraically:** $`K(C)`$ is any **finitely generated field extension of $`K`$ of transcendence degree $`1`$**.
+   - **In practice:** You start with $`K(t)`$ and adjoin an algebraic element $`y`$ satisfying an irreducible polynomial $`f(t, y) = 0`$ over $`K`$:
+```math
+K(C) \cong K(t)[y] / (f(t, y))
+```
+
+----
+
+### Galois Field $`\text{GF}(p^m)`$ Arithmetic
+
+You must use **BOTH simultaneously**: polynomial arithmetic modulo an irreducible polynomial $`f(x)`$ of degree $`m`$, where the coefficients are reduced modulo $`p`$. 
+_(Simply doing integer arithmetic modulo $`p^m`$ does not work when $`m > 1`$ because it produces zero divisors.)_
+
+Formally, $`\text{GF}(p^m)`$ is constructed as the quotient ring $`𝔽_p[x] / (f(x))`$, where $`f(x)`$ is an irreducible polynomial of degree $`m`$ over $`𝔽_p`$.
+
+#### Two-Layer Mental Model
+- **Inner layer (Coefficients):** These are numbers in $`\{0, 1, \dots, p-1\}`$, so they are reduced **modulo the prime number $`p`$**.
+- **Outer layer (Field elements):** These are polynomials of degree $`< m`$, so they are reduced **modulo the irreducible polynomial $`f(x)`$**.
+
+#### Concrete Example: $`\text{GF}(2^2) = \text{GF}(4)`$
+Here $`p = 2`$ and $`m = 2`$. Choose the irreducible polynomial $`f(x) = x^2 + x + 1`$ over $`𝔽_2`$.
+- **Elements:** $`\{0, 1, x, x+1\}`$
+- **Addition:** $`(x + 1) + (x + 1) = 2x + 2 \equiv 0 \pmod{2}`$
+- **Multiplication:** 
+```math
+   x \cdot (x + 1) = x^2 + x
+   ```
+  Since the degree is $`2 \ge m`$, reduce modulo $`f(x) = x^2 + x + 1`$ (using $`-1 \equiv +1 \pmod{2}`$):
+```math
+  x^2 + x \equiv (x^2 + x + 1) + 1 \equiv 1 \pmod{x^2 + x + 1}
+  ```
+
+----
+
+| Operation | What is reduced? | Modulus used | Purpose |
+| :--- | :--- | :--- | :--- |
+| **Coefficient math** | Individual numbers ($`a_i`$) | **$`\pmod{p}`$** | Keeps scalars inside $`𝔽_p`$ |
+| **Polynomial math** | Powers of $`x`$ ($`x^k`$) | **$`\pmod{f(x)}`$** | Keeps degree $`< m`$ and ensures inverses exist |
+
+----
+
+### Equations and Curves $`E`$ Defined Over $`\text{GF}(p^m)`$
+
+When an equation or curve $`E`$ is defined over $`\text{GF}(p^m)`$, every single constant, coordinate, and calculation lives inside that field—meaning all arithmetic follows 
+the $`\text{GF}(p^m)`$ rules (coefficients reduced $`\pmod{p}`$, and field elements reduced $`\pmod{f(z)}`$ using a distinct variable $`z`$ for the field's irreducible polynomial).
+
+For an elliptic curve $`E`$ given by $`y^2 = x^3 + ax + b`$ over $`\text{GF}(p^m) = 𝔽_p[z]/(f(z))`$:
+1. **Curve coefficients ($`a, b`$):** Elements of $`\text{GF}(p^m)`$ (polynomials in $`z`$ of degree $`< m`$).
+2. **Point coordinates ($`x, y`$):** Also polynomials in $`z`$ of degree $`< m`$.
+3. **Curve arithmetic:** Point checks and point additions reduce coefficients **$`\pmod{p}`$** and powers of $`z`$ **$`\pmod{f(z)}`$** at every step.
+
+#### Concrete Example: A Curve Over $`\text{GF}(3^2)`$
+Let $`p = 3`$ and $`m = 2`$, using $`f(z) = z^2 + 1`$ over $`𝔽_3`$ (so $`z^2 \equiv -1 \equiv 2 \pmod{f(z), 3}`$). Consider the elliptic curve $`E`$ given by:
+```math
+y^2 = x^3 + zx + 1
+```
+Checking if the point $`(x, y) = (z, z + 1)`$ lies on $`E`$:
+- **Left-hand side ($`y^2`$):**
+```math
+  (z + 1)^2 = z^2 + 2z + 1 \equiv 2 + 2z + 1 \equiv 2z \pmod{z^2 + 1, \, 3}
+  ```
+- **Right-hand side ($`x^3 + zx + 1`$):**
+```math
+  z^3 + z(z) + 1 = z(z^2) + z^2 + 1 \equiv z(2) + 2 + 1 \equiv 2z \pmod{z^2 + 1, \, 3}
+  ```
+Since both sides equal $`2z`$, the point $`(z, z+1)`$ lies on $`E`$.
+
+
+----
+
+### Concrete Calculation Inside $`𝔽_5(C)`$
+
+#### Setup: The Curve and Its Function Field
+Let $`q = 5`$, and consider the elliptic curve $`C`$ over $`𝔽_5`$ defined by:
+```math
+y^2 = t^3 + 2t + 1
+```
+
+Its function field is:
+```math
+𝔽_5(C) \cong 𝔽_5(t)[y] / (y^2 - t^3 - 2t - 1)
+```
+
+Every element in $`𝔽_5(C)`$ is written in the standard form $`g(t) + h(t)y`$, where $`g(t), h(t) \in 𝔽_5(t)`$ are rational functions of $`t`$ with coefficients modulo $`5`$. 
+The golden rule of this field is:
+```math
+y^2 = t^3 + 2t + 1
+```
+
+---
+
+#### 1. Multiplication Example
+Multiply two elements of $`𝔽_5(C)`$:
+```math
+A = t + 3y \quad \text{and} \quad B = 2t + y
+```
+
+1. **Expand normally like polynomials:**
+```math
+   A \cdot B = (t + 3y)(2t + y) = 2t^2 + ty + 6ty + 3y^2
+   ```
+2. **Reduce coefficients modulo $`5`$** (since $`6 \equiv 1 \pmod{5}`$):
+```math
+   A \cdot B = 2t^2 + 2ty + 3y^2
+   ```
+3. **Substitute $`y^2 = t^3 + 2t + 1`$** (modding out by the curve):
+```math
+   A \cdot B = 2t^2 + 2ty + 3(t^3 + 2t + 1) = 2t^2 + 2ty + 3t^3 + 6t + 3
+   ```
+4. **Reduce coefficients modulo $`5`$ and group in standard form $`g(t) + h(t)y`$** (since $`6 \equiv 1 \pmod{5}`$):
+```math
+   A \cdot B = (3t^3 + 2t^2 + t + 3) + (2t)y
+   ```
+
+---
+
+#### 2. Division (Finding a Multiplicative Inverse)
+Find the multiplicative inverse of $`B = 2t + y`$ by multiplying top and bottom by its conjugate $`2t - y`$:
+
+```math
+\frac{1}{2t + y} = \frac{2t - y}{(2t + y)(2t - y)} = \frac{2t - y}{4t^2 - y^2}
+```
+
+1. **Replace $`y^2`$ in the denominator with $`t^3 + 2t + 1`$:**
+
+```math
+4t^2 - y^2 = 4t^2 - (t^3 + 2t + 1) = -t^3 + 4t^2 - 2t - 1
+```
+   
+2. **Reduce coefficients modulo $`5`$** (in $`𝔽_5`$, $`-1 \equiv 4`$ and $`-2 \equiv 3`$):
+
+```math
+\text{Denominator} = 4t^3 + 4t^2 + 3t + 4
+```
+   
+```math
+\text{Numerator} = 2t - y = 2t + 4y
+```
+   
+3. **Write in standard form $`g(t) + h(t)y`$:**
+
+```math
+\frac{1}{2t + y} = \left(\frac{2t}{4t^3 + 4t^2 + 3t + 4}\right) + \left(\frac{4}{4t^3 + 4t^2 + 3t + 4}\right)y
+```
+
+----
+
+### Three-Layer Hierarchy: $`𝔽_q`$, $`𝔽_q(t)`$, and $`𝔽_q(C)`$
+
+The underlying scalar arithmetic (in $`𝔽_q`$) is the exact same across all three, while each step adds one new layer of polynomial or 
+rational variable arithmetic on top (where $`q = p^m`$):
+
+#### 1. Base Layer: $`𝔽_q = \text{GF}(p^m)`$ (The Scalars)
+- **What it is:** Polynomials in a generator $`z`$ of degree $`< m`$, with number coefficients reduced **$`\pmod{p}`$** and powers of $`z`$ reduced **$`\pmod{f(z)}`$.**
+- **Role:** These are the **constant scalars** used in the next two fields. Every time you add or multiply constants in $`𝔽_q(t)`$ or $`𝔽_q(C)`$, you use this exact $`𝔽_q`$ arithmetic.
+
+#### 2. Middle Layer: $`𝔽_q(t)`$ (Rational Functions in $`t`$)
+- **What it is:** Ratios of polynomials $`\frac{P(t)}{Q(t)}`$ in a new, independent variable $`t`$, where the **coefficients** of $`P(t)`$ and $`Q(t)`$ live in $`𝔽_q`$.
+- **What changes:** Unlike $`z`$ (which wraps around $`\pmod{f(z)}`$), $`t`$ is **transcendental**—meaning it does not satisfy any polynomial equation over $`𝔽_q`$.
+  So powers of $`t`$ ($`t, t^2, t^3, \dots , t^{1000}, \dots`$) never wrap around, and are all completely distinct elements. You never divide (ie reduce)
+  by a modulus polynomial in $t$ making the field infinite (even though the coefficients come from a finite pool of $q$ scalars, you can build polynomials in $t$
+  of arbitrarily high degree, giving infinitely many elements). Its coefficients still follow the exact $`𝔽_q`$ arithmetic from Layer 1.
+
+  ❇️ You only cancel common polynomial factors between the numerator and denominator of a rational function $`\frac{P(t)}{Q(t)}`$ (just like regular polynomials), and
+  reduce the coefficients using $`𝔽_{q}`$⁠ rules. 
+
+#### 3. Top Layer: $`𝔽_q(C)`$ (Functions on Curve $`C`$)
+- **What it is:** Elements of the form $`g(t) + h(t)y + \dots`$, where $`g(t), h(t) \in 𝔽_q(t)`$ and $`y`$ satisfies the curve's equation $`F(t, y) = 0`$.
+- **What changes:** You add a third variable $`y`$ that wraps around **$`\pmod{F(t, y)}`$,** while everything inside $`g(t)`$ and $`h(t)`$ still uses Layer 2 ($`𝔽_q(t)`$) and
+  Layer 1 ($`𝔽_q`$) arithmetic.
+
+#### Summary Comparison
+
+| Field | Variables Involved | Reduction Rules Applied | Size |
+| :--- | :--- | :--- | :--- |
+| **$`𝔽_q`$** | $`z`$ (field generator) | Numbers $`\pmod{p}`$, and $`z \pmod{f(z)}`$ | Finite ($`q = p^m`$) |
+| **$`𝔽_q(t)`$** | $`z, \, t`$ | Same $`𝔽_q`$ rules for coefficients; $`t`$ has **no** modulus | Infinite |
+| **$`𝔽_q(C)`$** | $`z, \, t, \, y`$ | Same $`𝔽_q(t)`$ rules for coefficients; $`y \pmod{F(t, y)}`$ | Infinite |
+
+_(Note: When $`m = 1`$, $`q = p`$ is prime, so there is no $`z`$ variable—Layer 1 is purely integer arithmetic $`\pmod{p}`$.)_
+
+🔆 $`𝔽_q`$ has $q$ elements. The subscript in $`𝔽_q`$ always tells you the exact number of elements in the field—so when $`q = p^m`$, the field $`𝔽_{p^m}`$ has $p^m$ elements.
+
+Because:
+- Each element of $`𝔽_{p^m} = 𝔽_p[x] / (f(x))`$ is uniquely written as a polynomial of degree $<m$⁠:
+```math
+a_{m-1}z^{m-1}+a_{m-2}z^{m-2}+\dots +a_{1}z+a_{0}
+```
+- There are $m$ coefficient slots ($`a_0, a_1, \dots, a_{m-1}`$).
+- Each slot can be filled with any of the $p$⁠ choices from $`\{0, 1, \dots, p-1\}`$.
+- Multiplying the choices across all slots gives:
+```math
+\underbrace{p\times p\times \dots \times p}_{m\text{\ times}}=p^{m}\text{\ elements}
+```
+
+----
+----
+
+### Complete Worked Example: $`𝔽_{3^2}(C)`$ ($`𝔽_9(C)`$)
+
+#### Layer 1: Building the Base Field $`𝔽_{3^2} = 𝔽_9`$ (Scalars)
+Here $`p = 3`$ and $`m = 2`$. Choose the irreducible polynomial $`f(z) = z^2 + 1`$ over $`𝔽_3`$
+
+Because: $`0^2+1=1`$, $`1^2+1=2`$, and $`2^2+1=5 \equiv 2 \pmod{3}`$ so $`z^2+1`$ has no roots in $`𝔽_3`$.
+
+- **Construction:** $`𝔽_{3^2} = 𝔽_3[z] / (z^2 + 1)`$
+- **The $`3^2 = 9`$ elements:** $`\{0, \, 1, \, 2, \, z, \, z+1, \, z+2, \, 2z, \, 2z+1, \, 2z+2\}`$
+- **Scalar arithmetic rules:**
+  1. Reduce number coefficients **$`\pmod{3}`$**.
+  2. Replace **$`z^2 \equiv -1 \equiv 2 \pmod{z^2 + 1, \, 3}`$**.
+
+---
+
+#### Layer 2: Building $`𝔽_{3^2}(t)`$ (Rational Functions in $`t`$)
+Introduce a transcendental variable $`t`$ whose powers ($`1, t, t^2, t^3, \dots`$) never wrap around.
+
+- **Elements:** Ratios of polynomials $`\frac{P(t)}{Q(t)}`$ where the coefficients of $`P(t)`$ and $`Q(t)`$ come from the $`9`$ elements of $`𝔽_{3^2}`$.
+- **Example element:** $`\frac{(z + 1)t^2 + 2zt + 1}{t + z} \in 𝔽_{3^2}(t)`$.
+
+---
+
+#### Layer 3: Defining the Curve $`C`$ and its Function Field $`𝔽_{3^2}(C)`$
+Define an elliptic curve $`C`$ over $`𝔽_{3^2}`$ using coefficients from $`𝔽_{3^2}`$:
+
+```math
+y^2 = t^3 + zt + 1
+```
+
+Its function field is the degree-$`2`$ extension of $`𝔽_{3^2}(t)`$:
+
+```math
+𝔽_{3^2}(C) \cong 𝔽_{3^2}(t)[y] / (y^2 - t^3 - zt - 1)
+```
+
+- **Standard form of elements:** $`g(t) + h(t)y`$, where $`g(t), h(t) \in 𝔽_{3^2}(t)`$.
+- **All active reduction rules at once:**
+  1. **Numbers:** Reduced $`\pmod{3}`$ (so $`-1 \equiv 2`$ and $`-2 \equiv 1`$).
+  2. **Scalar generator $`z`$:** $`z^2 = 2`$ (from $`z^2 + 1 = 0`$).
+  3. **Curve coordinate $`y`$:** $`y^2 = t^3 + zt + 1`$.
+  4. **Base variable $`t`$:** Never reduced.
+
+---
+
+#### 1. Multiplication Inside $`𝔽_{3^2}(C)`$
+Multiply two elements of $`𝔽_{3^2}(C)`$: $`A = zt + y`$ and $`B = (z + 1)t + 2y`$.
+
+1. **Expand normally like polynomials:** $`A \cdot B = (zt + y)\big((z + 1)t + 2y\big) = (z^2 + z)t^2 + (3z + 1)ty + 2y^2`$
+2. **Apply Layer 1 rules to the coefficients ($`\pmod{3}`$ and $`z^2 = 2`$):**
+   - Coefficient of $`t^2`$: $`z^2 + z = 2 + z = z + 2`$
+   - Coefficient of $`ty`$: $`3z + 1 \equiv 0 \cdot z + 1 \equiv 1 \pmod{3}`$
+   - Simplified expression: $`A \cdot B = (z + 2)t^2 + ty + 2y^2`$
+3. **Apply Layer 3 rule to $`y^2`$ (substitute $`y^2 = t^3 + zt + 1`$):** $`A \cdot B = (z + 2)t^2 + ty + 2(t^3 + zt + 1) = 2t^3 + (z + 2)t^2 + 2zt + 2 + ty`$
+4. **Write in standard form $`g(t) + h(t)y`$:** $`A \cdot B = \big(2t^3 + (z + 2)t^2 + 2zt + 2\big) + (t)y`$
+
+---
+
+#### 2. Division (Finding an Inverse) Inside $`𝔽_{3^2}(C)`$
+Find the multiplicative inverse of $`A = zt + y`$, i.e., compute $`\frac{1}{zt + y}`$.
+
+1. **Multiply top and bottom by the conjugate $`(zt - y)`$:** $`\frac{1}{zt + y} = \frac{zt - y}{(zt + y)(zt - y)} = \frac{zt - y}{z^2t^2 - y^2}`$
+2. **Simplify the denominator using Layer 1 ($`z^2 = 2`$) and Layer 3 ($`y^2 = t^3 + zt + 1`$):**
+   - Substitute: $`z^2t^2 - y^2 = 2t^2 - (t^3 + zt + 1) = -t^3 + 2t^2 - zt - 1`$
+   - Reduce negative signs modulo $`3`$ (using $`-1 \equiv 2 \pmod{3}`$): $`\text{Denominator} = 2t^3 + 2t^2 + 2zt + 2`$
+3. **Simplify the numerator modulo $`3`$:** $`\text{Numerator} = zt - y = zt + 2y`$
+4. **Write in standard form $`g(t) + h(t)y`$:**
+```math
+   \frac{1}{zt + y} = \left(\frac{zt}{2t^3 + 2t^2 + 2zt + 2}\right) + \left(\frac{2}{2t^3 + 2t^2 + 2zt + 2}\right)y
+   ```
+   _(Optional monic form, multiplying top and bottom by $`2 \in 𝔽_3^\times`$ since $`2 \cdot 2 \equiv 1 \pmod{3}`$)_:
+```math
+   \frac{1}{zt + y} = \left(\frac{2zt}{t^3 + t^2 + zt + 1}\right) + \left(\frac{1}{t^3 + t^2 + zt + 1}\right)y
+   ```
+
+----
+----
+
+- Higher-dimensional function fields like K(t₁, t₂) or K(S) for a surface S
+
+- What happens when K is not algebraically closed inside K(C) (an example of a curve over $`ℝ`$ that splits over $`ℂ`$⁠)
+
+- How to find multiplicative inverses in $`\text{GF}(p^m)`$ using the Extended Euclidean Algorithm
+
+- Why different irreducible polynomials of the same degree $m$⁠ produce isomorphic (structurally identical) fields
+
+- Real-world applications like AES encryption ($`\text{GF}(2^8)`$) or Reed-Solomon error correction
+
+- How point addition works on $`E(\text{GF}(p^m))`$ (using the Extended Euclidean Algorithm for division $`\mathinner{\;\left(\mod \,f(z)\right)}`$)
+
+- How the function field $`\text{GF}(p^m)(E)`$ builds one more layer of variables on top of this
 
 ----
 
