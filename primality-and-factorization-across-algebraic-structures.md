@@ -316,6 +316,15 @@ flowchart LR
 
 ----
 
+<img width="1413" height="737" alt="image" src="https://github.com/user-attachments/assets/203a5934-2f64-4c8e-895a-60825ef61e6f" />
+
+
+See ⏯️ [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/C_rESK81tUU?list=PL300nJOfVNKZH3H-2J_g1bZRYOx-dQUp3&t=100)
+[The Rosetta Stone (RH Saga S1E12) @ t=1m40s](https://youtu.be/C_rESK81tUU?list=PL300nJOfVNKZH3H-2J_g1bZRYOx-dQUp3&t=100)
+
+
+----
+
 ## Weak BSD Conjecture ([Algebraic Rank](https://en.wikipedia.org/wiki/Rank_of_an_abelian_group) aka [Elliptic Curve Rank](https://mathworld.wolfram.com/EllipticCurveRank.html) = [Analytic Rank](https://www.lmfdb.org/knowledge/show/ec.q.analytic_rank))
 
 <img width="939" height="520" alt="image" src="https://github.com/user-attachments/assets/fbd36457-c30c-4f1d-a7f4-6650000bb2f5" />
@@ -564,7 +573,62 @@ Since $`\#E(𝔽_q)`$ is always a positive integer (at least $1$ for the point a
 
 ----
 
+### Examples of Elliptic/Hyperelliptic Curves over $`𝔽_q`$, $`ℚ`$, $`ℂ`$ & $`𝔽_q[x]`$
+
+-  **$`𝔽_q`$**: Finite Field (Residue Field)
+-  **$`ℚ`$**: Number Field (Global Field)
+-  **$`ℂ`$**: Archimedean Field (Local Field)
+-  **$`𝔽_q[x]`$**: Polynomial Ring over Finite Field
+
+```sage
+#####
+# Sage Code for Counting Points on Curves: HEC (genus = 2) & EC (genus = 1)
+#####
+# Define a polynomial ring over GF(5)
+R.<x> = PolynomialRing(GF(5))
+
+# Define our specific curve of genus 2 (coefficients/code from the LMFDB page)
+C = HyperellipticCurve(R([1, 2, 1, 2, 6, 4, 1]))
+
+# Count solutions in GF(5), in GF(5^2), in GF(5^3), in GF(5^4)
+C.count_points(4)
+
+# https://www.lmfdb.org/EllipticCurve/Q/15/a/1 (Elliptic curve with LMFDB label 15.a1 (Cremona label 15a5))
+
+E = EllipticCurve('15a5')
+E.integral_points()
+
+E.torsion_order()
+E.torsion_points()
+```
+
+[![Open in SageMathCell](https://img.shields.io/badge/Open%20in-SageMathCell-3333FF?style=flat&logo=sagemath&logoColor=white)](https://sagecell.sagemath.org/?z=eJxVUEFOwzAQvFfqH1bqoa4U2UppOSDgQNrCASToFUHlupvUkuONbKehv8ehCUp9sEYz69kZTybxjEfj0QRWmGuLIKEic7ZUamnAaVsAndDB84YtZ-PRlt__PMIDvP_PbOMI-1NnVz5UO_AVKp1rBap2p0jlUKCtPcyBKcI8Khpt8ELRASF3VEI4Iry-bVZPUMkCo2MWl72cK3RojK6CVllrxbbsM01gnsDlvk1gEfFXnyGj2gbwZOqgyXrQ9lIg6dH3fIBvBnjR7uSqfb-rSMd0bNGZHkOo_J0QTdNwU-aHPSdXiPUwl_gQ6VJIkQLr-a57o8Oxa2bkHg2kSy7jWOawJCv_Sdn94zr2vrJm01acRnHNYywsnDR9wssLHsj5WHdH7oCOzYZUP_gL_OyVMw==&lang=sage&interacts=eJyLjgUAARUAuQ==) [Sage Code for Counting Points on Curves: HEC(g=2) & EC(g=1)](https://sagecell.sagemath.org/?z=eJxVUEFOwzAQvFfqH1bqoa4U2UppOSDgQNrCASToFUHlupvUkuONbKehv8ehCUp9sEYz69kZTybxjEfj0QRWmGuLIKEic7ZUamnAaVsAndDB84YtZ-PRlt__PMIDvP_PbOMI-1NnVz5UO_AVKp1rBap2p0jlUKCtPcyBKcI8Khpt8ELRASF3VEI4Iry-bVZPUMkCo2MWl72cK3RojK6CVllrxbbsM01gnsDlvk1gEfFXnyGj2gbwZOqgyXrQ9lIg6dH3fIBvBnjR7uSqfb-rSMd0bNGZHkOo_J0QTdNwU-aHPSdXiPUwl_gQ6VJIkQLr-a57o8Oxa2bkHg2kSy7jWOawJCv_Sdn94zr2vrJm01acRnHNYywsnDR9wssLHsj5WHdH7oCOzYZUP_gL_OyVMw==&lang=sage&interacts=eJyLjgUAARUAuQ==)
+
+
+#### Sage Docs for Elliptic Curves:
+
+- https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/ell_point.html
+- https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/ell_finite_field.html
+
+----
+
 ### Refs:
+
+#### Classification of Fields in Number Theory
+
+| **Category** | **Sub-Type** | **Examples** | **Metric / Topology** | **Role & Analogy** |
+|---|---|---|---|---|
+| **Global Fields** | **Number Fields** *(Characteristic 0)* | $`ℚ`$, $`ℚ(i)`$, $`ℚ(√5)`$ | **Incomplete** (has many different metrics—one for each prime $p$ and $`\infty`$) | **The Whole Earth:** Holds all arithmetic at once, but hard to do calculus on directly. |
+| **Global Fields** | **Function Fields** *(Characteristic $`p`$)* | $`𝔽_q(t)`$ (rational functions over $`𝔽_q`$) | **Incomplete** (one metric for each irreducible polynomial and $`1/t`$) | **The Geometric Twin:** Acts just like number fields, but for curves over finite fields. |
+| **Local Fields** | **Archimedean** *(Characteristic 0)* | $`ℝ`$, $`ℂ`$ | **Complete & Continuous**; satisfies $`\|n\| \to \infty`$ (can add $`1+1+\dots`$ to exceed any bound) | **Continuous Local Map:** Completion of a global field at the "infinite place" ($`\infty`$). |
+| **Local Fields** | **Non-Archimedean** *(Characteristic 0)* | $p$-adic numbers $`ℚ_p`$ and finite extensions | **Complete & Ultrametric**; satisfies $`\|x+y\| \leq \max(\|x\|, \|y\|)`$ (totally disconnected) | **$p$-adic Local Map:** Completion of $`ℚ`$ zoomed in at a single prime $`p`$. |
+| **Local Fields** | **Non-Archimedean** *(Characteristic $`p`$)* | Laurent series $`𝔽_q((t))`$ | **Complete & Ultrametric**; distance measured by lowest power of $`t`$ | **Function Field Local Map:** Completion of $`𝔽_q(t)`$ zoomed in at $`t = 0`$. |
+| **Residue Fields** | **Finite Fields** *(Characteristic $`p`$)* | $`𝔽_p`$, $`𝔽_q`$ | **Discrete & Finite** (trivial metric only; neither local nor global) | **Single Intersection:** What you get when you reduce a non-Archimedean local field mod $p$ (or $`t=0`$). |
+
+> [!NOTE]
+> 🔆 An Archimedean field of characteristic $p$ is mathematically impossible.
+
+----
 
 - https://www.math.columbia.edu/~calebji/mordell-weil.pdf
 
