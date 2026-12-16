@@ -716,8 +716,6 @@ E.torsion_points()
 > [!NOTE]
 > - 🔆 An Archimedean field of characteristic $p$ is mathematically impossible.
 > - 🔆 Any **_finite_** extension $L$ of field $K$, maintains the exact same classification as $K$.
-> - 🔆 $K(t)$: Function field of a line (genus-0 curve) over $K$.
->   - 🔆 $K(C)$: Finite extension of $K(t)$. Function field of a general curve $C$ over $K$.
 
 > [!IMPORTANT]
 > Ostrowski's Theorem proves that $ℝ$, $ℂ$⁠, $`ℚ_p`$⁠, and $`𝔽_q((t))`$ (and their finite extensions) are the only local fields that can ever exist.
@@ -733,6 +731,22 @@ E.torsion_points()
 | **$`ℝ`$** | Real projective line $`ℙ^1_ℝ`$ | $`ℝ(t)`$ | $`ℝ(C)`$ (finite extension of $`ℝ(t)`$) |
 | **$`ℚ`$** | Rational projective line $`ℙ^1_ℚ`$ | $`ℚ(t)`$ | $`ℚ(C)`$ (finite extension of $`ℚ(t)`$) |
 | **$`𝔽_q`$** | Finite projective line $`ℙ^1_{𝔽_q}`$ | $`𝔽_q(t)`$ | $`𝔽_q(C)`$ (finite extension of $`𝔽_q(t)`$) |
+
+> [!IMPORTANT]
+> - 🔆 $`K(t)`$: Function field of a line (genus-0 curve) over $K$. Purely Transcendental Field Extension of $`K`$.
+>   - Field of fractions of $`K[t]`$:
+>     - $`\frac{P(t)}{Q(t)}`$ where $`P(t)`$ & $`Q(t)`$ are polynomials in $`t`$ with coefficients in $`K`$ .
+>
+> - 🔆 $`K(C)`$: Function field of a general curve $`C`$ over $`K`$. Finite extension of $`K(t)`$.
+>   - Field of polynomials in $`y`$ with coefficients in $`K(t)`$ such that $`C(t,y)=0`$ . These polynomials will be of degree $`d-1`$ in $`y`$
+>     where $`d`$ is the degree of $`y`$ in $`C`$'s equation $`C(t,y)=0`$ .
+>   - When $`C`$ is a line, its equation is linear, so $`d=1`$ & field $`K(C)`$ will be polynomials of degree $`0`$ in $`y`$ ie of the form $`g(t)`$ (with no $`y`$ in it).
+>     But since these polynomials in $`y`$ have coefficients & "constants" in $`K(t)`$ ie $`g(t) \in K(t)`$:
+>     - So $`K(C) \equiv K(t)`$ when $`C`$ is a line.
+>   
+> ```math
+> 🔆 K \subset K(t) \subset K(C) 🔆
+> ```
 
 > [!NOTE]
 > 
@@ -994,9 +1008,9 @@ rational variable arithmetic on top (where $`q = p^m`$):
 
 | Field | Variables Involved | Reduction Rules Applied | Size | Elements |
 | :--- | :--- | :--- | :--- | :--- |
-| **$`𝔽_q`$** | $`z`$ (field generator) | Numbers $`\pmod{p}`$ ; $`z \pmod{f(z)}`$ | $`q`$; Finite ($`q = p^m`$) | $`𝔽_{p^m} = 𝔽_p[z] / (f(z))`$ ; $`f(z)`$ is an irreducible polynomial of degree $`m`$ in $`𝔽_p`$ . So field-elements form the finite set of unique polynomials of the form $`\left\{ a_{m-1}z^{m-1}+a_{m-2}z^{m-2}+\dots +a_{1}z+a_{0} \right\}`$ ; **coefficients** $`a_i \in 𝔽_p = \{0, 1, \dots, p-1\}`$ . _(For prime fields ($`m=1`$), elements become just $`\left\{a_{0} \right\}`$ ie $`\{0, 1, \dots, p-1\}`$ .)_ |
+| **$`𝔽_q`$** | $`z`$ (field generator) | Numbers $`\pmod{p}`$ ; $`z \pmod{f(z)}`$ | $`q`$; Finite ($`q = p^m`$) | $`𝔽_{p^m} = 𝔽_p[z] / (f(z))`$ ; $`f(z)`$ is an irreducible polynomial of degree $`m`$ in $`𝔽_p`$ . <br><br> • So field-elements form the finite set of unique polynomials of the form $`\left\{ a_{m-1}z^{m-1}+a_{m-2}z^{m-2}+\dots +a_{1}z+a_{0} \right\}`$ ; **coefficients** $`a_i \in 𝔽_p = \{0, 1, \dots, p-1\}`$ . <br><br> • _For prime fields ($`m=1`$), elements become just $`\left\{a_{0} \right\}`$ ie $`\{0, 1, \dots, p-1\}`$ ._ |
 | **$`𝔽_q(t)`$** | $`z, \, t`$ | Same $`𝔽_q`$ rules for coefficients; $`t`$ has **no** modulus | Infinite | $`\large \frac{P(t)}{Q(t)}`$ ; **coefficients** of $P(t)$ & $Q(t) \in 𝔽_q$ . |
-| **$`𝔽_q(C)`$** | $`z, \, t, \, y`$ | Same $`𝔽_q(t)`$ rules for coefficients; $`y \pmod{F(t, y)}`$ | Infinite | $`𝔽_q(C) = 𝔽_q(t)[y] / (F(t,y))`$ ; Curve $`C \equiv F(t,y)=0`$ . So field-elements form the infinite set of unique polynomials of the form $`\left\{ g_0(t)+g_1(t)y+\dots + g_{d-1}(t)y^{d-1} \right\}`$ ; where **coefficients** $`g_i(t) \in 𝔽_q(t)`$ & $d$ is degree of $y$ in $`C \equiv F(t,y)=0`$ . _(For Elliptic Curves ($`C \equiv E`$), $`d=2`$ . So $`𝔽_q(E)`$ elements become $`g(t) + h(t)y`$ ie linear in $`y`$ .)_ |
+| **$`𝔽_q(C)`$** | $`z, \, t, \, y`$ | Same $`𝔽_q(t)`$ rules for coefficients; $`y \pmod{F(t, y)}`$ | Infinite | $`𝔽_q(C) = 𝔽_q(t)[y] / (F(t,y))`$ ; Curve $`C \equiv F(t,y)=0`$ . <br><br> • So field-elements form the infinite set of unique polynomials of the form $`\left\{ g_0(t)+g_1(t)y+\dots + g_{d-1}(t)y^{d-1} \right\}`$ ; where **coefficients** $`g_i(t) \in 𝔽_q(t)`$ & $d$ is degree of $y$ in $`C \equiv F(t,y)=0`$ . <br><br> • _For Elliptic Curves ($`C \equiv E`$), $`d=2`$ . So $`𝔽_q(E)`$ elements become $`g(t) + h(t)y`$ ie linear in $`y`$ ._ <br><br> • For _Lines_, $`d=1`$ . So $`𝔽_q(C)`$ elements become just $`g(t)`$ with $`g(t) \in 𝔽_q(t)`$, meaning $`𝔽_q(C)`$ reduces to $`𝔽_q(t)`$ . |
 
 _(Note: When $`m = 1`$, $`q = p`$ is prime, so there is no $`z`$ variable—Layer 1 is purely integer arithmetic $`\pmod{p}`$ . Elements of $`𝔽_p`$ are just  $`\left\{a_{0} \right\}`$; 
 $`a_i \in 𝔽_p = \{0, 1, \dots, p-1\}`$, so elements of $`𝔽_p`$ are just $`\{0, 1, \dots, p-1\}`$ .)_
