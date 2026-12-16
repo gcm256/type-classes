@@ -984,24 +984,28 @@ rational variable arithmetic on top (where $`q = p^m`$):
   reduce the coefficients using $`𝔽_{q}`$⁠ rules. 
 
 #### 3. Top Layer: $`𝔽_q(C)`$ (Functions on Curve $`C`$)
-- **What it is:** Elements of the form $`g(t) + h(t)y + \dots`$, where $`g(t), h(t) \in 𝔽_q(t)`$ and $`y`$ satisfies the curve's equation $`F(t, y) = 0`$.
-- **What changes:** You add a third variable $`y`$ that wraps around **$`\pmod{F(t, y)}`$,** while everything inside $`g(t)`$ and $`h(t)`$ still uses Layer 2 ($`𝔽_q(t)`$) and
-  Layer 1 ($`𝔽_q`$) arithmetic.
+- **What it is:** Elements of the form $`g_0(t) + g_1(t)y + \dots +g_{d-1}(t)y^{d-1}`$, where $`g_i(t) \in 𝔽_q(t)`$ & $`y`$ satisfies the curve's equation $`F(t, y) = 0`$.
+  - $d$ is degree of $y$ in Curve's Equation $`F(t, y) = 0`$ .
+  - For Elliptic Curves, equation $`F(t, y) = 0`$ is of degree $2$ in $y$, so field-elements reduce to the form $`g(t) + h(t)y`$ ie linear in $`y`$ .
+- **What changes:** You add a third variable $`y`$ that wraps around **$`\pmod{F(t, y)}`$,** while everything inside $`g_i(t)`$, $`g(t)`$, $`h(t)`$ etc still uses Layer 2 ($`𝔽_q(t)`$)
+  and Layer 1 ($`𝔽_q`$) arithmetic.
 
 #### Summary Comparison
 
-| Field | Variables Involved | Reduction Rules Applied | Size |
-| :--- | :--- | :--- | :--- |
-| **$`𝔽_q`$** | $`z`$ (field generator) | Numbers $`\pmod{p}`$, and $`z \pmod{f(z)}`$ | Finite ($`q = p^m`$) |
-| **$`𝔽_q(t)`$** | $`z, \, t`$ | Same $`𝔽_q`$ rules for coefficients; $`t`$ has **no** modulus | Infinite |
-| **$`𝔽_q(C)`$** | $`z, \, t, \, y`$ | Same $`𝔽_q(t)`$ rules for coefficients; $`y \pmod{F(t, y)}`$ | Infinite |
+| Field | Variables Involved | Reduction Rules Applied | Size | Elements |
+| :--- | :--- | :--- | :--- | :--- |
+| **$`𝔽_q`$** | $`z`$ (field generator) | Numbers $`\pmod{p}`$ ; $`z \pmod{f(z)}`$ | $`q`$; Finite ($`q = p^m`$) | $`𝔽_{p^m} = 𝔽_p[z] / (f(z))`$ ; $`f(z)`$ is an irreducible polynomial of degree $`m`$ in $`𝔽_p`$ . So field-elements form the finite set of unique polynomials of the form $`\left\{ a_{m-1}z^{m-1}+a_{m-2}z^{m-2}+\dots +a_{1}z+a_{0} \right\}`$ ; **coefficients** $`a_i \in 𝔽_p = \{0, 1, \dots, p-1\}`$ . _(For prime fields ($`m=1`$), elements become just $`\left\{a_{0} \right\}`$ ie $`\{0, 1, \dots, p-1\}`$ .)_ |
+| **$`𝔽_q(t)`$** | $`z, \, t`$ | Same $`𝔽_q`$ rules for coefficients; $`t`$ has **no** modulus | Infinite | $`\large \frac{P(t)}{Q(t)}`$ ; **coefficients** of $P(t)$ & $Q(t) \in 𝔽_q$ . |
+| **$`𝔽_q(C)`$** | $`z, \, t, \, y`$ | Same $`𝔽_q(t)`$ rules for coefficients; $`y \pmod{F(t, y)}`$ | Infinite | $`𝔽_q(C) = 𝔽_q(t)[y] / (F(t,y))`$ ; Curve $`C \equiv F(t,y)=0`$ . So field-elements form the infinite set of unique polynomials of the form $`\left\{ g_0(t)+g_1(t)y+\dots + g_{d-1}(t)y^{d-1} \right\}`$ ; where **coefficients** $`g_i(t) \in 𝔽_q(t)`$ & $d$ is degree of $y$ in $`C \equiv F(t,y)=0`$ . _(For Elliptic Curves ($`C \equiv E`$), $`d=2`$ . So $`𝔽_q(E)`$ elements become $`g(t) + h(t)y`$ ie linear in $`y`$ .)_ |
 
-_(Note: When $`m = 1`$, $`q = p`$ is prime, so there is no $`z`$ variable—Layer 1 is purely integer arithmetic $`\pmod{p}`$.)_
+_(Note: When $`m = 1`$, $`q = p`$ is prime, so there is no $`z`$ variable—Layer 1 is purely integer arithmetic $`\pmod{p}`$ . Elements of $`𝔽_p`$ are just  $`\left\{a_{0} \right\}`$; 
+$`a_i \in 𝔽_p = \{0, 1, \dots, p-1\}`$, so elements of $`𝔽_p`$ are just $`\{0, 1, \dots, p-1\}`$ .)_
 
 🔆 $`𝔽_q`$ has $q$ elements. The subscript in $`𝔽_q`$ always tells you the exact number of elements in the field—so when $`q = p^m`$, the field $`𝔽_{p^m}`$ has $p^m$ elements.
 
 Because:
-- Each element of $`𝔽_{p^m} = 𝔽_p[x] / (f(x))`$ is uniquely written as a polynomial of degree $<m$⁠:
+- $`f(z)`$ is an irreducible polynomial of degree $`m`$ in $`𝔽_p`$ so dividing (ie reducing) mod $`f(z)`$ results in polynomials of degree $<m$ ie lesser than degree of $`f(z)`$.
+- Each element of $`𝔽_{p^m} = 𝔽_p[z] / (f(z))`$ is uniquely written as a polynomial of degree $<m$⁠:
 ```math
 a_{m-1}z^{m-1}+a_{m-2}z^{m-2}+\dots +a_{1}z+a_{0}
 ```
@@ -1091,9 +1095,10 @@ Find the multiplicative inverse of $`A = zt + y`$, i.e., compute $`\frac{1}{zt +
    ```
 
 ----
+$`\Large \color{crimson}\text{TODO}`$
 ----
 
-- Higher-dimensional function fields like K(t₁, t₂) or K(S) for a surface S
+- Explore Higher-dimensional function fields like K(t₁, t₂) or K(S) for a surface S
 
 - What happens when K is not algebraically closed inside K(C) (an example of a curve over $`ℝ`$ that splits over $`ℂ`$⁠)
 
