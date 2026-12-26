@@ -155,6 +155,9 @@ https://github.com/gcm256/crypto1/blob/master/DLP-exists--iff--Cyclic-Subgroup-e
 - [![SageMathCell](https://img.shields.io/badge/SageMathCell-3333FF?style=flat&logo=sagemath&logoColor=white)](https://sagecell.sagemath.org/) [SageMathCell](https://sagecell.sagemath.org/)
 - [![Vega Editor](https://img.shields.io/badge/Vega%20Editor-2450B2?style=flat&logo=vega&logoColor=white)](https://vega.github.io/editor/)
   [Vega Data Visualizations Online Editor](https://vega.github.io/editor/)
+- [![CoCalc](https://img.shields.io/badge/CoCalc-4A77A8?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBvbHlnb24gcG9pbnRzPSIxMiwyIDIyLDggMTIsMTQgMiw4IiBmaWxsPSIjRjVBNjIzIi8+PHBvbHlnb24gcG9pbnRzPSIyLDggMTIsMTQgMTIsMjIgMiwxNiIgZmlsbD0iIzRBNzdBOCIvPjxwb2x5Z29uIHBvaW50cz0iMjIsOCAxMiwxNCAxMiwyMiAyMiwxNiIgZmlsbD0iIzdGNEM4RCIvPjwvc3ZnPg==)](https://cocalc.ai/)
+  [CoCalc | Build and Use Software with AI](https://cocalc.ai/)
+  
 
 <!--
 https://github.com/vega/logos
