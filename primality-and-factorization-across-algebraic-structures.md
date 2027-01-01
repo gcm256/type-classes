@@ -203,7 +203,7 @@ This main branch consists of **two major themes**:
 > [!IMPORTANT]
 > ### Langlands Proofs
 > 
-> On 📅 28-Dec-2016 formal Lean proofs were published at https://github.com/constantterm/gln
+> On 📅 28-Dec-2016 formal [Lean|L∃∀N](https://lean-lang.org/) proofs were published at https://github.com/constantterm/gln
 > 
 > ⏯️ [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/35ao9cFJ9zA)
 > [From Fermat to the Langlands Breakthrough | What the New GL(n) Proof Claims](https://youtu.be/35ao9cFJ9zA)
@@ -1218,6 +1218,7 @@ $`\Large \color{crimson}\text{TODO}`$
 - https://www.math.columbia.edu/~calebji/expository.html
 - https://en.wikipedia.org/wiki/Langlands_program
 - https://en.wikipedia.org/wiki/Artin_reciprocity
+- https://en.wikipedia.org/wiki/Generalized_Ramanujan_conjecture
 - https://math.stackexchange.com/questions/4485824
 - https://math.stackexchange.com/questions/265392
 - https://kconrad.math.uconn.edu/blurbs/
