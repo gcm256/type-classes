@@ -197,8 +197,8 @@ $$
 [Langlands Program](https://youtu.be/_bJeKUosqoY) has many branches today. But the original _main branch_ (which is directly relevant for L-functions) can be called 
 **Global Langlands over Number Fields**.
 This main branch consists of **two major themes**:
-- Langlands Functoriality
-- Langlands Reciprocity[^1]
+- Langlands Functoriality[^1]
+- Langlands Reciprocity[^2]
 
 > [!IMPORTANT]
 > ### Langlands Proofs
@@ -1233,7 +1233,20 @@ $`\Large \color{crimson}\text{TODO}`$
 - [Columbia University Math Directed Reading Program (DRP)](https://www.math.columbia.edu/programs-math/undergraduate-program/undergraduate-research/drp/)
 - [Stanford Math Directed Reading Program](https://mathdrp.stanford.edu/)
 
-[^1]: Langlands reciprocity: L-functions, automorphic forms, and Diophantine equations \
+[^1]: 📄 [THE GENESIS AND GESTATION OF FUNCTORIALITY](https://publications.ias.edu/sites/default/files/TheGenesis.pdf), Professor Robert Langlands, TIFR, Mumbai, February 2005 \
+[Author's comments](https://publications.ias.edu/node/2664)
+
+    📃 [Functoriality in the theory of automorphic forms: its discovery and aims](https://www.jmilne.org/math/Documents/LanglandsF.pdf), Translation of: 
+    Robert P. Langlands, Funktorialitat in der Theorie der automorphen Formen: Ihre Entdeckung und ihre Ziele, in Emil Artin and beyond — class field theory and L-functions, 
+    European Math. Soc., 2015, pp. 175–209. (See https://www.jmilne.org/math/Documents)
+
+    📃 See Interview Robert P. Langlands: [Newsletter - European Math Society, September 2018 Issue 109](https://www.ems-ph.org/journals/newsletter/pdf/2018-09-109.pdf) \
+    (The EMS Newsletter is now published as [EMS Magazine](https://ems.press/journals/mag/read). Issues 1–118 were the Newsletter, ISSN 1027-488X)
+
+    📃 [THE PRINCIPLE OF FUNCTORIALITY](https://www.claymath.org/library/cw/arthur/pdf/57.pdf), JAMES ARTHUR, BULLETIN (New Series) OF THE AMERICAN MATHEMATICAL SOCIETY,
+    Volume 40, Number 1, Pages 39–53, S 0273-0979(02)00963-1, Article electronically published on October 10, 2002
+
+[^2]: 📄 Langlands reciprocity: L-functions, automorphic forms, and Diophantine equations \
 Appeared in The genesis of the Langlands program \
 (Julia Mueller, Freydoon Shahidi eds.), \
 London Mathematical Society Lecture Notes Series, vol. 467, 2021, 301-386. \
