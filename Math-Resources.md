@@ -192,6 +192,9 @@ Deep Indigo (2B2D8F)
 > [!NOTE]
 > For **Geometry Journals** See https://github.com/gcm256/geometry#geometry-journals
 
+- [European Mathematical Society (EMS) - Journals](https://ems.press/journals)
+- [EMS Magazine](https://ems.press/journals/mag/read)
+  - EMS Magazine [Read Online](https://euromathsoc.org/magazine/read) 
 - https://www.quantamagazine.org/
 - https://www.ias.ac.in/Journals/Resonance_Journal_of_Science_Education/
 - https://www.ias.ac.in/listing/issues/reso
@@ -233,6 +236,8 @@ Deep Indigo (2B2D8F)
 ## Publications
 
 - [Sigmundur Gudmundsson - Publications](https://www.matematik.lu.se/matematiklu/personal/sigma/publications.html)
+- https://www.jmilne.org/math/index.html
+- https://publications.ias.edu/math
 
 ### Geometry
 
