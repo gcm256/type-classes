@@ -192,12 +192,21 @@ $$
 
 ----
 
-## Langlands Program (Main Branch)[^1]
+## Langlands Program (Main Branch)
 
-Langlands Program has many branches today. But the original _main branch_ (which is directly relevant for L-functions) can be called **Global Langlands over Number Fields**.
+[Langlands Program](https://youtu.be/_bJeKUosqoY) has many branches today. But the original _main branch_ (which is directly relevant for L-functions) can be called 
+**Global Langlands over Number Fields**.
 This main branch consists of **two major themes**:
 - Langlands Functoriality
-- Langlands Reciprocity
+- Langlands Reciprocity[^1]
+
+> [!IMPORTANT]
+> ### Langlands Proofs
+> 
+> On 📅 28-Dec-2016 formal Lean proofs were published at https://github.com/constantterm/gln
+> 
+> ⏯️ [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/35ao9cFJ9zA)
+> [From Fermat to the Langlands Breakthrough | What the New GL(n) Proof Claims](https://youtu.be/35ao9cFJ9zA)
 
 ----
 <img width="1005" height="558" alt="Langlands Program" src="https://github.com/user-attachments/assets/d1769b3b-6de6-4b7d-ac3e-9077d9580f6f" />
@@ -225,7 +234,8 @@ Langlands Main Branch attempts to Meta-Generalize the General-Algebraic, General
 </div>
 
 > [!NOTE]
-> [Langlands Program](https://mathworld.wolfram.com/LanglandsProgram.html) includes a set of conjectures (many are proven, some are active research areas) about deep connections between:
+> [Langlands Program](https://mathworld.wolfram.com/LanglandsProgram.html) includes a set of conjectures (many are [proven](#langlands-proofs), some are active research areas)
+> about deep connections between:
 >
 > - Algebraic Number Theory & Galois Theory (using Abstract Algebra: Algebraic Fields & Group Theory) — eg [Artin L-Function L(s,ρ)](https://mathworld.wolfram.com/ArtinL-Function.html)
 >   (https://en.wikipedia.org/wiki/Artin_L-function),
